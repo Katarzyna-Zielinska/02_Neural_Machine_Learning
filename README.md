@@ -377,23 +377,23 @@ Forest.
 └── environment.yml
 ```
 
--   `data/` --- source and locally stored data required for the project,
+-   `data/` - source and locally stored data required for the project,
     including session metadata and the local AllenSDK data cache. Large
     raw NWB recordings and cache files are not included in the public
     repository.
--   `models/` --- trained machine learning classifiers serialized in
+-   `models/` - trained machine learning classifiers serialized in
     Joblib format for reuse without retraining.
--   `figures/` --- selected visualizations generated during the analysis
+-   `figures/` - selected visualizations generated during the analysis
     and embedded in this README.
--   `results/` --- generated numerical outputs, summary tables, model
+-   `results/` - generated numerical outputs, summary tables, model
     metrics, predictions, and intermediate analytical results.
--   `scripts/` --- Python scripts implementing the 15 stages of the
+-   `scripts/` - Python scripts implementing the 15 stages of the
     analysis workflow, from NWB inspection and spike extraction to model
     training and statistical validation.
--   `README.md` --- project description, objectives, dataset
+-   `README.md` - project description, objectives, dataset
     information, methods, selected results, and reproducibility
     documentation.
--   `environment.yml` --- Conda environment specification, including the
+-   `environment.yml` - Conda environment specification, including the
     software dependencies used in the project.
 
 The tree above reflects the intended public repository layout. It
