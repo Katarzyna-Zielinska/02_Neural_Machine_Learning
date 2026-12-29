@@ -1,0 +1,10 @@
+parameter,value
+cross_validation_method,StratifiedKFold
+number_of_folds,5
+random_state,42
+training_samples,2916
+reserved_test_samples,729
+number_of_neurons,959
+number_of_classes,3
+response_window_seconds,0.2
+preprocessing,Pipeline; fitted separately within each fold

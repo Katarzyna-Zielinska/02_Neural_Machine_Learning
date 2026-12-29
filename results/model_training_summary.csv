@@ -1,0 +1,10 @@
+parameter,value
+number_of_trials,3645
+number_of_neurons,959
+number_of_classes,3
+response_window_seconds,0.2
+test_size,0.2
+random_state,42
+training_samples,2916
+test_samples,729
+split_method,stratified random split

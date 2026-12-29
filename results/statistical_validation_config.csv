@@ -1,0 +1,15 @@
+parameter,value
+model,Support Vector Machine
+permutation_method,Training-label permutation test
+number_of_permutations,500
+random_state,42
+training_samples,2916
+test_samples,729
+number_of_neurons,959
+number_of_classes,3
+chance_level,0.3333333333333333
+confidence_interval,0.95
+confidence_interval_method,Wilson score interval
+significance_threshold,0.05
+test_labels_permuted,False
+training_labels_permuted,True

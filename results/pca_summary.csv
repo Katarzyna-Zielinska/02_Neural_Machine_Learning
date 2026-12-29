@@ -1,0 +1,10 @@
+metric,value
+number_of_trials,3645.0
+number_of_neurons,959.0
+number_of_components,959.0
+PC1_explained_variance_percent,5.282580128749964
+PC2_explained_variance_percent,2.2022838486098735
+PC1_PC2_cumulative_variance_percent,7.484863977359837
+components_for_80_percent,464.0
+components_for_90_percent,629.0
+components_for_95_percent,748.0

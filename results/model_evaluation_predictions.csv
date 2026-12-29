@@ -1,0 +1,2188 @@
+model,trial_index,true_orientation,predicted_orientation,correct
+Logistic Regression,3435,45.0,45.0,True
+Logistic Regression,122,90.0,45.0,False
+Logistic Regression,1463,0.0,90.0,False
+Logistic Regression,194,90.0,90.0,True
+Logistic Regression,1253,90.0,0.0,False
+Logistic Regression,3100,0.0,0.0,True
+Logistic Regression,210,45.0,0.0,False
+Logistic Regression,2132,45.0,0.0,False
+Logistic Regression,2246,0.0,0.0,True
+Logistic Regression,449,45.0,0.0,False
+Logistic Regression,3513,45.0,90.0,False
+Logistic Regression,2064,90.0,0.0,False
+Logistic Regression,2426,45.0,90.0,False
+Logistic Regression,1747,45.0,0.0,False
+Logistic Regression,3543,90.0,0.0,False
+Logistic Regression,1582,0.0,45.0,False
+Logistic Regression,31,45.0,0.0,False
+Logistic Regression,1336,0.0,45.0,False
+Logistic Regression,2942,0.0,0.0,True
+Logistic Regression,1604,0.0,0.0,True
+Logistic Regression,1926,0.0,45.0,False
+Logistic Regression,3088,90.0,90.0,True
+Logistic Regression,1595,0.0,0.0,True
+Logistic Regression,3458,0.0,45.0,False
+Logistic Regression,1854,0.0,0.0,True
+Logistic Regression,2136,45.0,45.0,True
+Logistic Regression,1685,90.0,0.0,False
+Logistic Regression,53,90.0,90.0,True
+Logistic Regression,3632,0.0,0.0,True
+Logistic Regression,755,45.0,0.0,False
+Logistic Regression,3189,0.0,45.0,False
+Logistic Regression,1602,0.0,0.0,True
+Logistic Regression,564,90.0,0.0,False
+Logistic Regression,1480,45.0,90.0,False
+Logistic Regression,1071,90.0,45.0,False
+Logistic Regression,2454,90.0,90.0,True
+Logistic Regression,1138,45.0,45.0,True
+Logistic Regression,1203,90.0,0.0,False
+Logistic Regression,2075,45.0,45.0,True
+Logistic Regression,1689,0.0,0.0,True
+Logistic Regression,3011,90.0,90.0,True
+Logistic Regression,69,90.0,90.0,True
+Logistic Regression,2832,45.0,90.0,False
+Logistic Regression,445,45.0,90.0,False
+Logistic Regression,649,90.0,0.0,False
+Logistic Regression,266,0.0,90.0,False
+Logistic Regression,2190,0.0,0.0,True
+Logistic Regression,3422,45.0,0.0,False
+Logistic Regression,861,90.0,0.0,False
+Logistic Regression,1539,90.0,45.0,False
+Logistic Regression,2899,0.0,0.0,True
+Logistic Regression,252,45.0,45.0,True
+Logistic Regression,918,90.0,90.0,True
+Logistic Regression,390,0.0,0.0,True
+Logistic Regression,3369,90.0,90.0,True
+Logistic Regression,1089,45.0,45.0,True
+Logistic Regression,1202,45.0,0.0,False
+Logistic Regression,2533,45.0,90.0,False
+Logistic Regression,1204,0.0,0.0,True
+Logistic Regression,3050,0.0,45.0,False
+Logistic Regression,1991,0.0,90.0,False
+Logistic Regression,2901,0.0,0.0,True
+Logistic Regression,3223,0.0,45.0,False
+Logistic Regression,311,45.0,0.0,False
+Logistic Regression,3398,0.0,45.0,False
+Logistic Regression,1436,45.0,45.0,True
+Logistic Regression,1667,90.0,90.0,True
+Logistic Regression,2007,90.0,45.0,False
+Logistic Regression,2813,45.0,45.0,True
+Logistic Regression,594,90.0,0.0,False
+Logistic Regression,2313,90.0,90.0,True
+Logistic Regression,3154,45.0,0.0,False
+Logistic Regression,2167,45.0,45.0,True
+Logistic Regression,1405,90.0,90.0,True
+Logistic Regression,2232,0.0,45.0,False
+Logistic Regression,1036,45.0,45.0,True
+Logistic Regression,1143,45.0,0.0,False
+Logistic Regression,528,45.0,45.0,True
+Logistic Regression,2917,0.0,0.0,True
+Logistic Regression,1282,0.0,0.0,True
+Logistic Regression,3453,0.0,0.0,True
+Logistic Regression,659,0.0,0.0,True
+Logistic Regression,484,45.0,0.0,False
+Logistic Regression,903,45.0,45.0,True
+Logistic Regression,2080,90.0,90.0,True
+Logistic Regression,3043,90.0,90.0,True
+Logistic Regression,1985,0.0,0.0,True
+Logistic Regression,2653,90.0,90.0,True
+Logistic Regression,2431,0.0,45.0,False
+Logistic Regression,546,45.0,45.0,True
+Logistic Regression,1275,0.0,45.0,False
+Logistic Regression,513,45.0,90.0,False
+Logistic Regression,3516,45.0,90.0,False
+Logistic Regression,3267,0.0,45.0,False
+Logistic Regression,3111,0.0,45.0,False
+Logistic Regression,2175,45.0,45.0,True
+Logistic Regression,3367,90.0,0.0,False
+Logistic Regression,1923,0.0,45.0,False
+Logistic Regression,2553,90.0,90.0,True
+Logistic Regression,957,45.0,45.0,True
+Logistic Regression,2836,0.0,90.0,False
+Logistic Regression,1087,90.0,0.0,False
+Logistic Regression,1489,45.0,90.0,False
+Logistic Regression,2354,90.0,90.0,True
+Logistic Regression,1769,45.0,45.0,True
+Logistic Regression,1942,90.0,45.0,False
+Logistic Regression,2355,90.0,45.0,False
+Logistic Regression,3110,45.0,90.0,False
+Logistic Regression,2767,90.0,0.0,False
+Logistic Regression,51,0.0,0.0,True
+Logistic Regression,1341,0.0,45.0,False
+Logistic Regression,3350,0.0,0.0,True
+Logistic Regression,2154,45.0,90.0,False
+Logistic Regression,3549,90.0,90.0,True
+Logistic Regression,3241,45.0,90.0,False
+Logistic Regression,195,90.0,90.0,True
+Logistic Regression,1015,45.0,45.0,True
+Logistic Regression,911,0.0,0.0,True
+Logistic Regression,2444,90.0,45.0,False
+Logistic Regression,646,90.0,90.0,True
+Logistic Regression,531,45.0,0.0,False
+Logistic Regression,495,0.0,90.0,False
+Logistic Regression,33,45.0,45.0,True
+Logistic Regression,2174,0.0,45.0,False
+Logistic Regression,653,0.0,90.0,False
+Logistic Regression,974,0.0,0.0,True
+Logistic Regression,2107,45.0,0.0,False
+Logistic Regression,818,0.0,0.0,True
+Logistic Regression,2971,45.0,90.0,False
+Logistic Regression,1231,45.0,45.0,True
+Logistic Regression,2100,0.0,0.0,True
+Logistic Regression,525,90.0,90.0,True
+Logistic Regression,323,45.0,90.0,False
+Logistic Regression,1642,0.0,90.0,False
+Logistic Regression,203,90.0,90.0,True
+Logistic Regression,1127,90.0,90.0,True
+Logistic Regression,1107,45.0,90.0,False
+Logistic Regression,1759,45.0,45.0,True
+Logistic Regression,1628,0.0,0.0,True
+Logistic Regression,355,90.0,90.0,True
+Logistic Regression,813,45.0,0.0,False
+Logistic Regression,574,90.0,0.0,False
+Logistic Regression,2090,0.0,45.0,False
+Logistic Regression,607,90.0,45.0,False
+Logistic Regression,3644,90.0,90.0,True
+Logistic Regression,1490,45.0,90.0,False
+Logistic Regression,2441,45.0,90.0,False
+Logistic Regression,3619,0.0,0.0,True
+Logistic Regression,1590,45.0,45.0,True
+Logistic Regression,338,90.0,90.0,True
+Logistic Regression,724,0.0,90.0,False
+Logistic Regression,3087,90.0,45.0,False
+Logistic Regression,2955,45.0,90.0,False
+Logistic Regression,2586,45.0,45.0,True
+Logistic Regression,4,0.0,90.0,False
+Logistic Regression,647,90.0,90.0,True
+Logistic Regression,1353,45.0,45.0,True
+Logistic Regression,1403,0.0,0.0,True
+Logistic Regression,1068,90.0,0.0,False
+Logistic Regression,3007,0.0,90.0,False
+Logistic Regression,2811,45.0,0.0,False
+Logistic Regression,2305,0.0,45.0,False
+Logistic Regression,3089,45.0,0.0,False
+Logistic Regression,3147,0.0,0.0,True
+Logistic Regression,1055,90.0,45.0,False
+Logistic Regression,2403,45.0,0.0,False
+Logistic Regression,1277,90.0,90.0,True
+Logistic Regression,452,45.0,45.0,True
+Logistic Regression,277,0.0,90.0,False
+Logistic Regression,1530,0.0,45.0,False
+Logistic Regression,3195,0.0,45.0,False
+Logistic Regression,2739,0.0,0.0,True
+Logistic Regression,3227,90.0,45.0,False
+Logistic Regression,2877,45.0,0.0,False
+Logistic Regression,1722,0.0,0.0,True
+Logistic Regression,3562,0.0,0.0,True
+Logistic Regression,2676,90.0,0.0,False
+Logistic Regression,1947,90.0,0.0,False
+Logistic Regression,3345,0.0,45.0,False
+Logistic Regression,3565,45.0,0.0,False
+Logistic Regression,2023,0.0,90.0,False
+Logistic Regression,407,45.0,90.0,False
+Logistic Regression,2376,0.0,45.0,False
+Logistic Regression,3291,0.0,0.0,True
+Logistic Regression,1765,45.0,45.0,True
+Logistic Regression,1059,0.0,0.0,True
+Logistic Regression,2043,90.0,90.0,True
+Logistic Regression,436,45.0,45.0,True
+Logistic Regression,1364,45.0,90.0,False
+Logistic Regression,655,0.0,0.0,True
+Logistic Regression,227,90.0,90.0,True
+Logistic Regression,1223,45.0,45.0,True
+Logistic Regression,67,0.0,45.0,False
+Logistic Regression,2063,45.0,90.0,False
+Logistic Regression,784,90.0,90.0,True
+Logistic Regression,2664,0.0,0.0,True
+Logistic Regression,1588,90.0,45.0,False
+Logistic Regression,2284,45.0,45.0,True
+Logistic Regression,3390,45.0,45.0,True
+Logistic Regression,3567,0.0,45.0,False
+Logistic Regression,3310,90.0,90.0,True
+Logistic Regression,3344,90.0,90.0,True
+Logistic Regression,3618,0.0,0.0,True
+Logistic Regression,798,45.0,0.0,False
+Logistic Regression,2196,45.0,90.0,False
+Logistic Regression,2263,90.0,0.0,False
+Logistic Regression,3211,45.0,45.0,True
+Logistic Regression,2970,0.0,0.0,True
+Logistic Regression,2831,90.0,45.0,False
+Logistic Regression,3077,90.0,90.0,True
+Logistic Regression,1712,90.0,45.0,False
+Logistic Regression,3054,0.0,0.0,True
+Logistic Regression,1493,90.0,0.0,False
+Logistic Regression,1306,90.0,45.0,False
+Logistic Regression,2390,90.0,0.0,False
+Logistic Regression,1855,45.0,0.0,False
+Logistic Regression,1668,45.0,0.0,False
+Logistic Regression,993,0.0,0.0,True
+Logistic Regression,395,90.0,45.0,False
+Logistic Regression,2065,0.0,0.0,True
+Logistic Regression,3115,90.0,90.0,True
+Logistic Regression,1659,45.0,45.0,True
+Logistic Regression,1733,45.0,90.0,False
+Logistic Regression,2312,90.0,0.0,False
+Logistic Regression,3333,45.0,45.0,True
+Logistic Regression,2410,45.0,90.0,False
+Logistic Regression,1135,90.0,90.0,True
+Logistic Regression,790,90.0,45.0,False
+Logistic Regression,2309,45.0,0.0,False
+Logistic Regression,3061,45.0,90.0,False
+Logistic Regression,3479,45.0,90.0,False
+Logistic Regression,1180,0.0,90.0,False
+Logistic Regression,454,90.0,90.0,True
+Logistic Regression,1005,90.0,0.0,False
+Logistic Regression,1987,0.0,90.0,False
+Logistic Regression,3327,0.0,0.0,True
+Logistic Regression,1046,90.0,90.0,True
+Logistic Regression,154,90.0,45.0,False
+Logistic Regression,3035,45.0,0.0,False
+Logistic Regression,2872,90.0,45.0,False
+Logistic Regression,1161,90.0,0.0,False
+Logistic Regression,2948,90.0,45.0,False
+Logistic Regression,1831,90.0,45.0,False
+Logistic Regression,1460,90.0,90.0,True
+Logistic Regression,600,90.0,90.0,True
+Logistic Regression,2350,0.0,0.0,True
+Logistic Regression,2763,90.0,90.0,True
+Logistic Regression,3409,0.0,0.0,True
+Logistic Regression,353,90.0,0.0,False
+Logistic Regression,1478,0.0,45.0,False
+Logistic Regression,2500,45.0,90.0,False
+Logistic Regression,2177,45.0,0.0,False
+Logistic Regression,2303,0.0,45.0,False
+Logistic Regression,1133,45.0,45.0,True
+Logistic Regression,1182,0.0,0.0,True
+Logistic Regression,2393,45.0,0.0,False
+Logistic Regression,3219,0.0,90.0,False
+Logistic Regression,3450,90.0,90.0,True
+Logistic Regression,3183,90.0,45.0,False
+Logistic Regression,474,0.0,90.0,False
+Logistic Regression,684,90.0,90.0,True
+Logistic Regression,84,45.0,0.0,False
+Logistic Regression,2777,45.0,0.0,False
+Logistic Regression,2718,90.0,90.0,True
+Logistic Regression,1874,45.0,90.0,False
+Logistic Regression,509,0.0,45.0,False
+Logistic Regression,8,45.0,0.0,False
+Logistic Regression,455,90.0,45.0,False
+Logistic Regression,1183,90.0,90.0,True
+Logistic Regression,1333,45.0,45.0,True
+Logistic Regression,840,0.0,0.0,True
+Logistic Regression,1146,90.0,45.0,False
+Logistic Regression,2118,45.0,90.0,False
+Logistic Regression,2181,45.0,0.0,False
+Logistic Regression,3306,45.0,90.0,False
+Logistic Regression,669,90.0,45.0,False
+Logistic Regression,3092,0.0,45.0,False
+Logistic Regression,149,45.0,45.0,True
+Logistic Regression,3070,0.0,90.0,False
+Logistic Regression,1573,90.0,90.0,True
+Logistic Regression,534,0.0,45.0,False
+Logistic Regression,14,45.0,90.0,False
+Logistic Regression,347,45.0,45.0,True
+Logistic Regression,1222,0.0,45.0,False
+Logistic Regression,1575,45.0,0.0,False
+Logistic Regression,2674,0.0,0.0,True
+Logistic Regression,2922,90.0,90.0,True
+Logistic Regression,1221,0.0,0.0,True
+Logistic Regression,1984,0.0,90.0,False
+Logistic Regression,637,0.0,45.0,False
+Logistic Regression,895,45.0,90.0,False
+Logistic Regression,3592,90.0,0.0,False
+Logistic Regression,1836,45.0,0.0,False
+Logistic Regression,1950,0.0,0.0,True
+Logistic Regression,3101,90.0,90.0,True
+Logistic Regression,2006,45.0,45.0,True
+Logistic Regression,3360,45.0,45.0,True
+Logistic Regression,3278,45.0,90.0,False
+Logistic Regression,2259,0.0,0.0,True
+Logistic Regression,2506,0.0,0.0,True
+Logistic Regression,497,45.0,45.0,True
+Logistic Regression,1970,45.0,45.0,True
+Logistic Regression,3166,90.0,90.0,True
+Logistic Regression,3066,45.0,0.0,False
+Logistic Regression,738,45.0,45.0,True
+Logistic Regression,150,45.0,90.0,False
+Logistic Regression,3480,0.0,45.0,False
+Logistic Regression,2850,45.0,90.0,False
+Logistic Regression,644,45.0,90.0,False
+Logistic Regression,3022,45.0,45.0,True
+Logistic Regression,753,45.0,45.0,True
+Logistic Regression,1756,0.0,45.0,False
+Logistic Regression,1445,0.0,45.0,False
+Logistic Regression,692,0.0,90.0,False
+Logistic Regression,2240,45.0,90.0,False
+Logistic Regression,2511,90.0,45.0,False
+Logistic Regression,2262,90.0,45.0,False
+Logistic Regression,1538,0.0,45.0,False
+Logistic Regression,3252,0.0,45.0,False
+Logistic Regression,1767,0.0,0.0,True
+Logistic Regression,3596,0.0,0.0,True
+Logistic Regression,2992,45.0,0.0,False
+Logistic Regression,1035,90.0,90.0,True
+Logistic Regression,2300,90.0,45.0,False
+Logistic Regression,1043,0.0,45.0,False
+Logistic Regression,155,0.0,0.0,True
+Logistic Regression,1880,0.0,45.0,False
+Logistic Regression,2582,0.0,90.0,False
+Logistic Regression,1212,90.0,90.0,True
+Logistic Regression,2184,90.0,0.0,False
+Logistic Regression,3424,45.0,0.0,False
+Logistic Regression,1812,45.0,45.0,True
+Logistic Regression,1299,90.0,0.0,False
+Logistic Regression,1029,45.0,90.0,False
+Logistic Regression,581,90.0,90.0,True
+Logistic Regression,3068,0.0,0.0,True
+Logistic Regression,3429,45.0,45.0,True
+Logistic Regression,976,45.0,45.0,True
+Logistic Regression,2909,0.0,0.0,True
+Logistic Regression,1905,90.0,90.0,True
+Logistic Regression,2924,45.0,0.0,False
+Logistic Regression,3295,0.0,0.0,True
+Logistic Regression,1003,90.0,90.0,True
+Logistic Regression,576,90.0,90.0,True
+Logistic Regression,419,0.0,45.0,False
+Logistic Regression,3094,90.0,90.0,True
+Logistic Regression,3400,90.0,0.0,False
+Logistic Regression,475,90.0,45.0,False
+Logistic Regression,2239,90.0,0.0,False
+Logistic Regression,425,45.0,0.0,False
+Logistic Regression,1818,0.0,45.0,False
+Logistic Regression,1162,90.0,90.0,True
+Logistic Regression,3394,0.0,0.0,True
+Logistic Regression,2268,90.0,90.0,True
+Logistic Regression,1349,90.0,45.0,False
+Logistic Regression,1731,0.0,45.0,False
+Logistic Regression,2645,90.0,90.0,True
+Logistic Regression,3023,45.0,0.0,False
+Logistic Regression,1248,45.0,0.0,False
+Logistic Regression,202,90.0,0.0,False
+Logistic Regression,2943,90.0,0.0,False
+Logistic Regression,2892,45.0,45.0,True
+Logistic Regression,2961,45.0,45.0,True
+Logistic Regression,2591,0.0,0.0,True
+Logistic Regression,2977,90.0,90.0,True
+Logistic Regression,2659,45.0,45.0,True
+Logistic Regression,30,0.0,0.0,True
+Logistic Regression,1491,0.0,45.0,False
+Logistic Regression,661,90.0,90.0,True
+Logistic Regression,1472,0.0,0.0,True
+Logistic Regression,1211,45.0,45.0,True
+Logistic Regression,96,90.0,90.0,True
+Logistic Regression,1315,90.0,90.0,True
+Logistic Regression,2097,45.0,45.0,True
+Logistic Regression,2731,90.0,90.0,True
+Logistic Regression,2016,45.0,45.0,True
+Logistic Regression,2950,45.0,45.0,True
+Logistic Regression,316,90.0,90.0,True
+Logistic Regression,305,90.0,90.0,True
+Logistic Regression,2242,45.0,45.0,True
+Logistic Regression,1110,45.0,0.0,False
+Logistic Regression,1332,45.0,0.0,False
+Logistic Regression,2192,45.0,0.0,False
+Logistic Regression,3478,0.0,45.0,False
+Logistic Regression,2771,90.0,45.0,False
+Logistic Regression,345,90.0,90.0,True
+Logistic Regression,864,90.0,0.0,False
+Logistic Regression,1554,45.0,90.0,False
+Logistic Regression,3138,90.0,0.0,False
+Logistic Regression,3357,90.0,0.0,False
+Logistic Regression,1400,45.0,45.0,True
+Logistic Regression,2153,0.0,90.0,False
+Logistic Regression,320,0.0,45.0,False
+Logistic Regression,2338,0.0,90.0,False
+Logistic Regression,2773,45.0,45.0,True
+Logistic Regression,1023,0.0,0.0,True
+Logistic Regression,2738,45.0,90.0,False
+Logistic Regression,1466,45.0,45.0,True
+Logistic Regression,2601,0.0,0.0,True
+Logistic Regression,3300,0.0,0.0,True
+Logistic Regression,3125,90.0,0.0,False
+Logistic Regression,1309,45.0,0.0,False
+Logistic Regression,410,45.0,90.0,False
+Logistic Regression,2756,90.0,45.0,False
+Logistic Regression,114,45.0,0.0,False
+Logistic Regression,1803,0.0,45.0,False
+Logistic Regression,2111,0.0,45.0,False
+Logistic Regression,1742,90.0,0.0,False
+Logistic Regression,1199,0.0,0.0,True
+Logistic Regression,140,45.0,45.0,True
+Logistic Regression,2708,0.0,0.0,True
+Logistic Regression,295,0.0,90.0,False
+Logistic Regression,2923,45.0,90.0,False
+Logistic Regression,2662,0.0,90.0,False
+Logistic Regression,1826,90.0,0.0,False
+Logistic Regression,2060,45.0,45.0,True
+Logistic Regression,3521,90.0,45.0,False
+Logistic Regression,192,45.0,45.0,True
+Logistic Regression,2445,45.0,45.0,True
+Logistic Regression,2952,45.0,0.0,False
+Logistic Regression,41,90.0,90.0,True
+Logistic Regression,2358,45.0,90.0,False
+Logistic Regression,1936,90.0,45.0,False
+Logistic Regression,205,45.0,45.0,True
+Logistic Regression,2633,45.0,45.0,True
+Logistic Regression,3417,90.0,90.0,True
+Logistic Regression,3340,90.0,90.0,True
+Logistic Regression,2593,90.0,0.0,False
+Logistic Regression,1481,90.0,90.0,True
+Logistic Regression,1766,0.0,45.0,False
+Logistic Regression,2737,90.0,45.0,False
+Logistic Regression,3137,90.0,90.0,True
+Logistic Regression,459,90.0,0.0,False
+Logistic Regression,612,0.0,45.0,False
+Logistic Regression,780,0.0,0.0,True
+Logistic Regression,3610,90.0,0.0,False
+Logistic Regression,2416,45.0,45.0,True
+Logistic Regression,1882,45.0,90.0,False
+Logistic Regression,1992,45.0,0.0,False
+Logistic Regression,523,0.0,90.0,False
+Logistic Regression,330,45.0,90.0,False
+Logistic Regression,1233,90.0,0.0,False
+Logistic Regression,440,45.0,45.0,True
+Logistic Regression,247,45.0,45.0,True
+Logistic Regression,70,0.0,90.0,False
+Logistic Regression,2384,45.0,90.0,False
+Logistic Regression,2839,0.0,0.0,True
+Logistic Regression,2712,45.0,45.0,True
+Logistic Regression,2291,0.0,0.0,True
+Logistic Regression,2775,90.0,90.0,True
+Logistic Regression,1142,90.0,45.0,False
+Logistic Regression,664,0.0,90.0,False
+Logistic Regression,1601,90.0,90.0,True
+Logistic Regression,2133,90.0,90.0,True
+Logistic Regression,81,45.0,0.0,False
+Logistic Regression,434,45.0,45.0,True
+Logistic Regression,596,90.0,90.0,True
+Logistic Regression,1525,90.0,0.0,False
+Logistic Regression,441,45.0,45.0,True
+Logistic Regression,44,90.0,90.0,True
+Logistic Regression,290,0.0,0.0,True
+Logistic Regression,3468,0.0,45.0,False
+Logistic Regression,1986,45.0,90.0,False
+Logistic Regression,3380,0.0,0.0,True
+Logistic Regression,1409,45.0,0.0,False
+Logistic Regression,1820,45.0,90.0,False
+Logistic Regression,1176,45.0,90.0,False
+Logistic Regression,2216,45.0,90.0,False
+Logistic Regression,3159,0.0,0.0,True
+Logistic Regression,2468,45.0,0.0,False
+Logistic Regression,3437,45.0,0.0,False
+Logistic Regression,302,90.0,90.0,True
+Logistic Regression,705,0.0,0.0,True
+Logistic Regression,2125,45.0,45.0,True
+Logistic Regression,2151,0.0,45.0,False
+Logistic Regression,3247,45.0,45.0,True
+Logistic Regression,771,90.0,0.0,False
+Logistic Regression,2726,0.0,0.0,True
+Logistic Regression,816,45.0,0.0,False
+Logistic Regression,520,0.0,0.0,True
+Logistic Regression,2934,0.0,90.0,False
+Logistic Regression,2424,90.0,0.0,False
+Logistic Regression,232,45.0,0.0,False
+Logistic Regression,538,45.0,0.0,False
+Logistic Regression,372,90.0,90.0,True
+Logistic Regression,3207,0.0,0.0,True
+Logistic Regression,3638,0.0,0.0,True
+Logistic Regression,226,90.0,90.0,True
+Logistic Regression,3246,45.0,45.0,True
+Logistic Regression,1890,0.0,90.0,False
+Logistic Regression,315,90.0,0.0,False
+Logistic Regression,1586,45.0,0.0,False
+Logistic Regression,3230,90.0,0.0,False
+Logistic Regression,1061,0.0,0.0,True
+Logistic Regression,819,90.0,45.0,False
+Logistic Regression,2546,0.0,0.0,True
+Logistic Regression,1300,45.0,0.0,False
+Logistic Regression,2574,0.0,45.0,False
+Logistic Regression,2666,0.0,0.0,True
+Logistic Regression,3286,90.0,45.0,False
+Logistic Regression,1461,90.0,45.0,False
+Logistic Regression,3117,90.0,45.0,False
+Logistic Regression,3465,0.0,0.0,True
+Logistic Regression,589,45.0,0.0,False
+Logistic Regression,793,0.0,45.0,False
+Logistic Regression,2657,45.0,90.0,False
+Logistic Regression,2604,0.0,0.0,True
+Logistic Regression,945,90.0,45.0,False
+Logistic Regression,496,0.0,0.0,True
+Logistic Regression,3064,0.0,0.0,True
+Logistic Regression,2089,45.0,45.0,True
+Logistic Regression,821,45.0,0.0,False
+Logistic Regression,2369,0.0,0.0,True
+Logistic Regression,1914,90.0,90.0,True
+Logistic Regression,392,0.0,0.0,True
+Logistic Regression,2253,90.0,0.0,False
+Logistic Regression,3116,45.0,90.0,False
+Logistic Regression,871,0.0,0.0,True
+Logistic Regression,2011,90.0,45.0,False
+Logistic Regression,2985,45.0,0.0,False
+Logistic Regression,1030,45.0,45.0,True
+Logistic Regression,1264,0.0,0.0,True
+Logistic Regression,1327,45.0,90.0,False
+Logistic Regression,726,90.0,45.0,False
+Logistic Regression,2236,45.0,45.0,True
+Logistic Regression,49,45.0,45.0,True
+Logistic Regression,1990,45.0,90.0,False
+Logistic Regression,652,90.0,90.0,True
+Logistic Regression,2611,90.0,90.0,True
+Logistic Regression,1330,90.0,0.0,False
+Logistic Regression,1195,0.0,45.0,False
+Logistic Regression,268,45.0,45.0,True
+Logistic Regression,1426,45.0,90.0,False
+Logistic Regression,2451,0.0,0.0,True
+Logistic Regression,3031,45.0,45.0,True
+Logistic Regression,2101,45.0,0.0,False
+Logistic Regression,1366,90.0,90.0,True
+Logistic Regression,2752,45.0,0.0,False
+Logistic Regression,3430,0.0,0.0,True
+Logistic Regression,402,45.0,0.0,False
+Logistic Regression,943,45.0,45.0,True
+Logistic Regression,1757,0.0,45.0,False
+Logistic Regression,2834,90.0,90.0,True
+Logistic Regression,193,0.0,45.0,False
+Logistic Regression,1387,90.0,90.0,True
+Logistic Regression,2545,90.0,90.0,True
+Logistic Regression,1412,90.0,90.0,True
+Logistic Regression,1170,90.0,90.0,True
+Logistic Regression,2641,0.0,90.0,False
+Logistic Regression,603,0.0,45.0,False
+Logistic Regression,3379,45.0,90.0,False
+Logistic Regression,424,0.0,0.0,True
+Logistic Regression,1977,0.0,45.0,False
+Logistic Regression,354,90.0,45.0,False
+Logistic Regression,1181,90.0,45.0,False
+Logistic Regression,47,0.0,90.0,False
+Logistic Regression,1475,90.0,0.0,False
+Logistic Regression,3175,0.0,0.0,True
+Logistic Regression,995,45.0,45.0,True
+Logistic Regression,1522,0.0,45.0,False
+Logistic Regression,1727,45.0,90.0,False
+Logistic Regression,322,90.0,45.0,False
+Logistic Regression,638,90.0,90.0,True
+Logistic Regression,1617,90.0,0.0,False
+Logistic Regression,3330,0.0,0.0,True
+Logistic Regression,1922,45.0,90.0,False
+Logistic Regression,2681,45.0,45.0,True
+Logistic Regression,2730,0.0,0.0,True
+Logistic Regression,1503,45.0,0.0,False
+Logistic Regression,3228,45.0,90.0,False
+Logistic Regression,3073,90.0,90.0,True
+Logistic Regression,1789,0.0,90.0,False
+Logistic Regression,2491,0.0,45.0,False
+Logistic Regression,1515,90.0,45.0,False
+Logistic Regression,1411,45.0,90.0,False
+Logistic Regression,2346,0.0,45.0,False
+Logistic Regression,3019,45.0,0.0,False
+Logistic Regression,1470,90.0,45.0,False
+Logistic Regression,60,90.0,90.0,True
+Logistic Regression,378,0.0,0.0,True
+Logistic Regression,2757,90.0,90.0,True
+Logistic Regression,1949,90.0,90.0,True
+Logistic Regression,2711,90.0,90.0,True
+Logistic Regression,296,90.0,0.0,False
+Logistic Regression,3258,45.0,45.0,True
+Logistic Regression,1334,0.0,90.0,False
+Logistic Regression,383,90.0,90.0,True
+Logistic Regression,2558,0.0,0.0,True
+Logistic Regression,3165,45.0,0.0,False
+Logistic Regression,2432,0.0,90.0,False
+Logistic Regression,2599,90.0,45.0,False
+Logistic Regression,2881,45.0,45.0,True
+Logistic Regression,804,45.0,0.0,False
+Logistic Regression,2129,45.0,45.0,True
+Logistic Regression,3354,0.0,90.0,False
+Logistic Regression,1834,0.0,0.0,True
+Logistic Regression,3413,45.0,90.0,False
+Logistic Regression,3489,0.0,0.0,True
+Logistic Regression,468,0.0,0.0,True
+Logistic Regression,1542,90.0,0.0,False
+Logistic Regression,394,0.0,0.0,True
+Logistic Regression,579,90.0,45.0,False
+Logistic Regression,108,90.0,0.0,False
+Logistic Regression,2218,90.0,90.0,True
+Logistic Regression,542,90.0,90.0,True
+Logistic Regression,728,45.0,45.0,True
+Logistic Regression,3597,90.0,90.0,True
+Logistic Regression,715,0.0,0.0,True
+Logistic Regression,167,45.0,45.0,True
+Logistic Regression,688,0.0,0.0,True
+Logistic Regression,2890,0.0,90.0,False
+Logistic Regression,3421,45.0,90.0,False
+Logistic Regression,2768,90.0,90.0,True
+Logistic Regression,1145,45.0,45.0,True
+Logistic Regression,1217,45.0,90.0,False
+Logistic Regression,1850,45.0,45.0,True
+Logistic Regression,3297,45.0,45.0,True
+Logistic Regression,2322,90.0,90.0,True
+Logistic Regression,2457,0.0,0.0,True
+Logistic Regression,1244,90.0,45.0,False
+Logistic Regression,3079,0.0,0.0,True
+Logistic Regression,2821,45.0,0.0,False
+Logistic Regression,98,45.0,90.0,False
+Logistic Regression,2128,45.0,45.0,True
+Logistic Regression,719,45.0,45.0,True
+Logistic Regression,111,0.0,0.0,True
+Logistic Regression,605,0.0,90.0,False
+Logistic Regression,3620,0.0,0.0,True
+Logistic Regression,9,45.0,90.0,False
+Logistic Regression,1450,0.0,0.0,True
+Logistic Regression,2201,0.0,0.0,True
+Logistic Regression,2429,90.0,90.0,True
+Logistic Regression,558,90.0,0.0,False
+Logistic Regression,788,45.0,45.0,True
+Logistic Regression,2463,90.0,90.0,True
+Logistic Regression,2710,45.0,90.0,False
+Logistic Regression,2953,0.0,0.0,True
+Logistic Regression,2038,90.0,90.0,True
+Logistic Regression,2784,45.0,90.0,False
+Logistic Regression,3040,0.0,0.0,True
+Logistic Regression,760,0.0,0.0,True
+Logistic Regression,3184,0.0,0.0,True
+Logistic Regression,1257,45.0,90.0,False
+Logistic Regression,325,90.0,90.0,True
+Logistic Regression,272,90.0,90.0,True
+Logistic Regression,2823,45.0,45.0,True
+Logistic Regression,742,90.0,45.0,False
+Logistic Regression,3080,0.0,0.0,True
+Logistic Regression,3504,90.0,90.0,True
+Logistic Regression,3315,45.0,90.0,False
+Logistic Regression,888,90.0,45.0,False
+Logistic Regression,2960,90.0,90.0,True
+Logistic Regression,2287,90.0,90.0,True
+Logistic Regression,2764,90.0,90.0,True
+Logistic Regression,493,0.0,0.0,True
+Logistic Regression,107,0.0,0.0,True
+Logistic Regression,3403,90.0,45.0,False
+Logistic Regression,2311,0.0,90.0,False
+Logistic Regression,2803,90.0,90.0,True
+Logistic Regression,2535,0.0,45.0,False
+Logistic Regression,660,0.0,45.0,False
+Logistic Regression,857,0.0,45.0,False
+Logistic Regression,1975,0.0,45.0,False
+Logistic Regression,1535,90.0,90.0,True
+Logistic Regression,285,90.0,45.0,False
+Logistic Regression,1938,0.0,0.0,True
+Logistic Regression,3476,90.0,0.0,False
+Logistic Regression,654,0.0,0.0,True
+Logistic Regression,3104,45.0,90.0,False
+Logistic Regression,1608,90.0,90.0,True
+Logistic Regression,2088,0.0,45.0,False
+Logistic Regression,1730,90.0,90.0,True
+Logistic Regression,2001,0.0,0.0,True
+Logistic Regression,292,90.0,90.0,True
+Logistic Regression,3607,45.0,0.0,False
+Logistic Regression,1276,0.0,45.0,False
+Logistic Regression,2816,45.0,90.0,False
+Logistic Regression,2980,90.0,90.0,True
+Logistic Regression,2722,90.0,45.0,False
+Logistic Regression,2478,90.0,90.0,True
+Logistic Regression,2418,0.0,45.0,False
+Logistic Regression,2505,90.0,90.0,True
+Logistic Regression,3178,90.0,45.0,False
+Logistic Regression,3120,45.0,90.0,False
+Logistic Regression,1415,90.0,45.0,False
+Logistic Regression,909,0.0,0.0,True
+Logistic Regression,3132,90.0,90.0,True
+Logistic Regression,892,0.0,0.0,True
+Logistic Regression,1184,45.0,90.0,False
+Logistic Regression,99,90.0,90.0,True
+Logistic Regression,2062,90.0,45.0,False
+Logistic Regression,3446,90.0,90.0,True
+Logistic Regression,1647,90.0,90.0,True
+Logistic Regression,1250,0.0,0.0,True
+Logistic Regression,2025,0.0,45.0,False
+Logistic Regression,3406,0.0,90.0,False
+Logistic Regression,1495,0.0,0.0,True
+Logistic Regression,3020,90.0,90.0,True
+Logistic Regression,1948,90.0,45.0,False
+Logistic Regression,972,90.0,90.0,True
+Logistic Regression,2096,90.0,90.0,True
+Logistic Regression,2809,0.0,0.0,True
+Logistic Regression,799,0.0,0.0,True
+Logistic Regression,3442,45.0,45.0,True
+Logistic Regression,3323,45.0,45.0,True
+Logistic Regression,1033,45.0,0.0,False
+Logistic Regression,2619,90.0,90.0,True
+Logistic Regression,2207,45.0,45.0,True
+Logistic Regression,2033,0.0,45.0,False
+Logistic Regression,937,0.0,0.0,True
+Logistic Regression,3588,0.0,90.0,False
+Logistic Regression,2372,0.0,45.0,False
+Logistic Regression,1974,0.0,45.0,False
+Logistic Regression,457,90.0,45.0,False
+Logistic Regression,1878,45.0,45.0,True
+Logistic Regression,2637,0.0,45.0,False
+Logistic Regression,2294,45.0,45.0,True
+Logistic Regression,125,0.0,0.0,True
+Logistic Regression,1078,90.0,90.0,True
+Logistic Regression,986,45.0,90.0,False
+Logistic Regression,1262,0.0,0.0,True
+Logistic Regression,3133,0.0,90.0,False
+Logistic Regression,2150,45.0,0.0,False
+Logistic Regression,2794,0.0,0.0,True
+Logistic Regression,2905,0.0,0.0,True
+Logistic Regression,318,90.0,45.0,False
+Logistic Regression,3505,90.0,45.0,False
+Logistic Regression,2161,45.0,0.0,False
+Logistic Regression,377,0.0,90.0,False
+Random Forest,3435,45.0,45.0,True
+Random Forest,122,90.0,90.0,True
+Random Forest,1463,0.0,90.0,False
+Random Forest,194,90.0,90.0,True
+Random Forest,1253,90.0,90.0,True
+Random Forest,3100,0.0,45.0,False
+Random Forest,210,45.0,0.0,False
+Random Forest,2132,45.0,45.0,True
+Random Forest,2246,0.0,0.0,True
+Random Forest,449,45.0,0.0,False
+Random Forest,3513,45.0,45.0,True
+Random Forest,2064,90.0,0.0,False
+Random Forest,2426,45.0,0.0,False
+Random Forest,1747,45.0,90.0,False
+Random Forest,3543,90.0,90.0,True
+Random Forest,1582,0.0,0.0,True
+Random Forest,31,45.0,0.0,False
+Random Forest,1336,0.0,45.0,False
+Random Forest,2942,0.0,0.0,True
+Random Forest,1604,0.0,0.0,True
+Random Forest,1926,0.0,0.0,True
+Random Forest,3088,90.0,90.0,True
+Random Forest,1595,0.0,0.0,True
+Random Forest,3458,0.0,45.0,False
+Random Forest,1854,0.0,0.0,True
+Random Forest,2136,45.0,90.0,False
+Random Forest,1685,90.0,45.0,False
+Random Forest,53,90.0,45.0,False
+Random Forest,3632,0.0,0.0,True
+Random Forest,755,45.0,0.0,False
+Random Forest,3189,0.0,0.0,True
+Random Forest,1602,0.0,0.0,True
+Random Forest,564,90.0,45.0,False
+Random Forest,1480,45.0,0.0,False
+Random Forest,1071,90.0,45.0,False
+Random Forest,2454,90.0,0.0,False
+Random Forest,1138,45.0,90.0,False
+Random Forest,1203,90.0,45.0,False
+Random Forest,2075,45.0,45.0,True
+Random Forest,1689,0.0,45.0,False
+Random Forest,3011,90.0,90.0,True
+Random Forest,69,90.0,90.0,True
+Random Forest,2832,45.0,45.0,True
+Random Forest,445,45.0,90.0,False
+Random Forest,649,90.0,90.0,True
+Random Forest,266,0.0,90.0,False
+Random Forest,2190,0.0,45.0,False
+Random Forest,3422,45.0,45.0,True
+Random Forest,861,90.0,45.0,False
+Random Forest,1539,90.0,0.0,False
+Random Forest,2899,0.0,90.0,False
+Random Forest,252,45.0,90.0,False
+Random Forest,918,90.0,90.0,True
+Random Forest,390,0.0,0.0,True
+Random Forest,3369,90.0,45.0,False
+Random Forest,1089,45.0,90.0,False
+Random Forest,1202,45.0,0.0,False
+Random Forest,2533,45.0,0.0,False
+Random Forest,1204,0.0,0.0,True
+Random Forest,3050,0.0,0.0,True
+Random Forest,1991,0.0,0.0,True
+Random Forest,2901,0.0,0.0,True
+Random Forest,3223,0.0,45.0,False
+Random Forest,311,45.0,90.0,False
+Random Forest,3398,0.0,45.0,False
+Random Forest,1436,45.0,0.0,False
+Random Forest,1667,90.0,0.0,False
+Random Forest,2007,90.0,90.0,True
+Random Forest,2813,45.0,0.0,False
+Random Forest,594,90.0,0.0,False
+Random Forest,2313,90.0,90.0,True
+Random Forest,3154,45.0,90.0,False
+Random Forest,2167,45.0,45.0,True
+Random Forest,1405,90.0,90.0,True
+Random Forest,2232,0.0,45.0,False
+Random Forest,1036,45.0,90.0,False
+Random Forest,1143,45.0,45.0,True
+Random Forest,528,45.0,0.0,False
+Random Forest,2917,0.0,0.0,True
+Random Forest,1282,0.0,45.0,False
+Random Forest,3453,0.0,0.0,True
+Random Forest,659,0.0,0.0,True
+Random Forest,484,45.0,45.0,True
+Random Forest,903,45.0,45.0,True
+Random Forest,2080,90.0,90.0,True
+Random Forest,3043,90.0,90.0,True
+Random Forest,1985,0.0,0.0,True
+Random Forest,2653,90.0,0.0,False
+Random Forest,2431,0.0,0.0,True
+Random Forest,546,45.0,0.0,False
+Random Forest,1275,0.0,90.0,False
+Random Forest,513,45.0,90.0,False
+Random Forest,3516,45.0,45.0,True
+Random Forest,3267,0.0,90.0,False
+Random Forest,3111,0.0,45.0,False
+Random Forest,2175,45.0,45.0,True
+Random Forest,3367,90.0,0.0,False
+Random Forest,1923,0.0,0.0,True
+Random Forest,2553,90.0,45.0,False
+Random Forest,957,45.0,45.0,True
+Random Forest,2836,0.0,45.0,False
+Random Forest,1087,90.0,90.0,True
+Random Forest,1489,45.0,90.0,False
+Random Forest,2354,90.0,45.0,False
+Random Forest,1769,45.0,90.0,False
+Random Forest,1942,90.0,45.0,False
+Random Forest,2355,90.0,90.0,True
+Random Forest,3110,45.0,0.0,False
+Random Forest,2767,90.0,45.0,False
+Random Forest,51,0.0,0.0,True
+Random Forest,1341,0.0,0.0,True
+Random Forest,3350,0.0,45.0,False
+Random Forest,2154,45.0,90.0,False
+Random Forest,3549,90.0,90.0,True
+Random Forest,3241,45.0,0.0,False
+Random Forest,195,90.0,90.0,True
+Random Forest,1015,45.0,0.0,False
+Random Forest,911,0.0,0.0,True
+Random Forest,2444,90.0,90.0,True
+Random Forest,646,90.0,45.0,False
+Random Forest,531,45.0,45.0,True
+Random Forest,495,0.0,0.0,True
+Random Forest,33,45.0,45.0,True
+Random Forest,2174,0.0,0.0,True
+Random Forest,653,0.0,90.0,False
+Random Forest,974,0.0,0.0,True
+Random Forest,2107,45.0,45.0,True
+Random Forest,818,0.0,0.0,True
+Random Forest,2971,45.0,0.0,False
+Random Forest,1231,45.0,0.0,False
+Random Forest,2100,0.0,0.0,True
+Random Forest,525,90.0,45.0,False
+Random Forest,323,45.0,90.0,False
+Random Forest,1642,0.0,0.0,True
+Random Forest,203,90.0,90.0,True
+Random Forest,1127,90.0,90.0,True
+Random Forest,1107,45.0,90.0,False
+Random Forest,1759,45.0,90.0,False
+Random Forest,1628,0.0,45.0,False
+Random Forest,355,90.0,45.0,False
+Random Forest,813,45.0,45.0,True
+Random Forest,574,90.0,45.0,False
+Random Forest,2090,0.0,45.0,False
+Random Forest,607,90.0,90.0,True
+Random Forest,3644,90.0,90.0,True
+Random Forest,1490,45.0,90.0,False
+Random Forest,2441,45.0,90.0,False
+Random Forest,3619,0.0,0.0,True
+Random Forest,1590,45.0,90.0,False
+Random Forest,338,90.0,90.0,True
+Random Forest,724,0.0,0.0,True
+Random Forest,3087,90.0,90.0,True
+Random Forest,2955,45.0,0.0,False
+Random Forest,2586,45.0,45.0,True
+Random Forest,4,0.0,0.0,True
+Random Forest,647,90.0,90.0,True
+Random Forest,1353,45.0,45.0,True
+Random Forest,1403,0.0,0.0,True
+Random Forest,1068,90.0,45.0,False
+Random Forest,3007,0.0,0.0,True
+Random Forest,2811,45.0,0.0,False
+Random Forest,2305,0.0,0.0,True
+Random Forest,3089,45.0,45.0,True
+Random Forest,3147,0.0,0.0,True
+Random Forest,1055,90.0,90.0,True
+Random Forest,2403,45.0,0.0,False
+Random Forest,1277,90.0,90.0,True
+Random Forest,452,45.0,0.0,False
+Random Forest,277,0.0,0.0,True
+Random Forest,1530,0.0,45.0,False
+Random Forest,3195,0.0,0.0,True
+Random Forest,2739,0.0,0.0,True
+Random Forest,3227,90.0,90.0,True
+Random Forest,2877,45.0,0.0,False
+Random Forest,1722,0.0,0.0,True
+Random Forest,3562,0.0,45.0,False
+Random Forest,2676,90.0,90.0,True
+Random Forest,1947,90.0,45.0,False
+Random Forest,3345,0.0,0.0,True
+Random Forest,3565,45.0,90.0,False
+Random Forest,2023,0.0,0.0,True
+Random Forest,407,45.0,45.0,True
+Random Forest,2376,0.0,0.0,True
+Random Forest,3291,0.0,0.0,True
+Random Forest,1765,45.0,45.0,True
+Random Forest,1059,0.0,0.0,True
+Random Forest,2043,90.0,90.0,True
+Random Forest,436,45.0,45.0,True
+Random Forest,1364,45.0,90.0,False
+Random Forest,655,0.0,45.0,False
+Random Forest,227,90.0,90.0,True
+Random Forest,1223,45.0,90.0,False
+Random Forest,67,0.0,45.0,False
+Random Forest,2063,45.0,45.0,True
+Random Forest,784,90.0,90.0,True
+Random Forest,2664,0.0,0.0,True
+Random Forest,1588,90.0,90.0,True
+Random Forest,2284,45.0,90.0,False
+Random Forest,3390,45.0,45.0,True
+Random Forest,3567,0.0,0.0,True
+Random Forest,3310,90.0,90.0,True
+Random Forest,3344,90.0,45.0,False
+Random Forest,3618,0.0,0.0,True
+Random Forest,798,45.0,0.0,False
+Random Forest,2196,45.0,0.0,False
+Random Forest,2263,90.0,0.0,False
+Random Forest,3211,45.0,45.0,True
+Random Forest,2970,0.0,0.0,True
+Random Forest,2831,90.0,90.0,True
+Random Forest,3077,90.0,90.0,True
+Random Forest,1712,90.0,0.0,False
+Random Forest,3054,0.0,0.0,True
+Random Forest,1493,90.0,0.0,False
+Random Forest,1306,90.0,90.0,True
+Random Forest,2390,90.0,0.0,False
+Random Forest,1855,45.0,45.0,True
+Random Forest,1668,45.0,45.0,True
+Random Forest,993,0.0,0.0,True
+Random Forest,395,90.0,45.0,False
+Random Forest,2065,0.0,0.0,True
+Random Forest,3115,90.0,0.0,False
+Random Forest,1659,45.0,0.0,False
+Random Forest,1733,45.0,90.0,False
+Random Forest,2312,90.0,90.0,True
+Random Forest,3333,45.0,45.0,True
+Random Forest,2410,45.0,45.0,True
+Random Forest,1135,90.0,90.0,True
+Random Forest,790,90.0,90.0,True
+Random Forest,2309,45.0,0.0,False
+Random Forest,3061,45.0,0.0,False
+Random Forest,3479,45.0,0.0,False
+Random Forest,1180,0.0,45.0,False
+Random Forest,454,90.0,90.0,True
+Random Forest,1005,90.0,90.0,True
+Random Forest,1987,0.0,45.0,False
+Random Forest,3327,0.0,45.0,False
+Random Forest,1046,90.0,90.0,True
+Random Forest,154,90.0,0.0,False
+Random Forest,3035,45.0,45.0,True
+Random Forest,2872,90.0,45.0,False
+Random Forest,1161,90.0,0.0,False
+Random Forest,2948,90.0,90.0,True
+Random Forest,1831,90.0,0.0,False
+Random Forest,1460,90.0,0.0,False
+Random Forest,600,90.0,90.0,True
+Random Forest,2350,0.0,0.0,True
+Random Forest,2763,90.0,45.0,False
+Random Forest,3409,0.0,45.0,False
+Random Forest,353,90.0,45.0,False
+Random Forest,1478,0.0,0.0,True
+Random Forest,2500,45.0,45.0,True
+Random Forest,2177,45.0,0.0,False
+Random Forest,2303,0.0,0.0,True
+Random Forest,1133,45.0,0.0,False
+Random Forest,1182,0.0,0.0,True
+Random Forest,2393,45.0,45.0,True
+Random Forest,3219,0.0,0.0,True
+Random Forest,3450,90.0,90.0,True
+Random Forest,3183,90.0,90.0,True
+Random Forest,474,0.0,90.0,False
+Random Forest,684,90.0,90.0,True
+Random Forest,84,45.0,0.0,False
+Random Forest,2777,45.0,0.0,False
+Random Forest,2718,90.0,0.0,False
+Random Forest,1874,45.0,45.0,True
+Random Forest,509,0.0,45.0,False
+Random Forest,8,45.0,90.0,False
+Random Forest,455,90.0,45.0,False
+Random Forest,1183,90.0,90.0,True
+Random Forest,1333,45.0,45.0,True
+Random Forest,840,0.0,90.0,False
+Random Forest,1146,90.0,90.0,True
+Random Forest,2118,45.0,45.0,True
+Random Forest,2181,45.0,45.0,True
+Random Forest,3306,45.0,45.0,True
+Random Forest,669,90.0,45.0,False
+Random Forest,3092,0.0,0.0,True
+Random Forest,149,45.0,90.0,False
+Random Forest,3070,0.0,45.0,False
+Random Forest,1573,90.0,90.0,True
+Random Forest,534,0.0,45.0,False
+Random Forest,14,45.0,90.0,False
+Random Forest,347,45.0,0.0,False
+Random Forest,1222,0.0,45.0,False
+Random Forest,1575,45.0,0.0,False
+Random Forest,2674,0.0,0.0,True
+Random Forest,2922,90.0,90.0,True
+Random Forest,1221,0.0,90.0,False
+Random Forest,1984,0.0,0.0,True
+Random Forest,637,0.0,0.0,True
+Random Forest,895,45.0,0.0,False
+Random Forest,3592,90.0,0.0,False
+Random Forest,1836,45.0,90.0,False
+Random Forest,1950,0.0,0.0,True
+Random Forest,3101,90.0,90.0,True
+Random Forest,2006,45.0,45.0,True
+Random Forest,3360,45.0,0.0,False
+Random Forest,3278,45.0,45.0,True
+Random Forest,2259,0.0,45.0,False
+Random Forest,2506,0.0,0.0,True
+Random Forest,497,45.0,0.0,False
+Random Forest,1970,45.0,45.0,True
+Random Forest,3166,90.0,45.0,False
+Random Forest,3066,45.0,45.0,True
+Random Forest,738,45.0,45.0,True
+Random Forest,150,45.0,45.0,True
+Random Forest,3480,0.0,0.0,True
+Random Forest,2850,45.0,0.0,False
+Random Forest,644,45.0,90.0,False
+Random Forest,3022,45.0,0.0,False
+Random Forest,753,45.0,90.0,False
+Random Forest,1756,0.0,45.0,False
+Random Forest,1445,0.0,45.0,False
+Random Forest,692,0.0,45.0,False
+Random Forest,2240,45.0,0.0,False
+Random Forest,2511,90.0,90.0,True
+Random Forest,2262,90.0,0.0,False
+Random Forest,1538,0.0,0.0,True
+Random Forest,3252,0.0,0.0,True
+Random Forest,1767,0.0,90.0,False
+Random Forest,3596,0.0,0.0,True
+Random Forest,2992,45.0,0.0,False
+Random Forest,1035,90.0,90.0,True
+Random Forest,2300,90.0,90.0,True
+Random Forest,1043,0.0,0.0,True
+Random Forest,155,0.0,0.0,True
+Random Forest,1880,0.0,45.0,False
+Random Forest,2582,0.0,0.0,True
+Random Forest,1212,90.0,90.0,True
+Random Forest,2184,90.0,45.0,False
+Random Forest,3424,45.0,45.0,True
+Random Forest,1812,45.0,45.0,True
+Random Forest,1299,90.0,90.0,True
+Random Forest,1029,45.0,45.0,True
+Random Forest,581,90.0,90.0,True
+Random Forest,3068,0.0,90.0,False
+Random Forest,3429,45.0,90.0,False
+Random Forest,976,45.0,45.0,True
+Random Forest,2909,0.0,45.0,False
+Random Forest,1905,90.0,90.0,True
+Random Forest,2924,45.0,45.0,True
+Random Forest,3295,0.0,0.0,True
+Random Forest,1003,90.0,90.0,True
+Random Forest,576,90.0,90.0,True
+Random Forest,419,0.0,0.0,True
+Random Forest,3094,90.0,45.0,False
+Random Forest,3400,90.0,90.0,True
+Random Forest,475,90.0,45.0,False
+Random Forest,2239,90.0,0.0,False
+Random Forest,425,45.0,0.0,False
+Random Forest,1818,0.0,45.0,False
+Random Forest,1162,90.0,45.0,False
+Random Forest,3394,0.0,0.0,True
+Random Forest,2268,90.0,0.0,False
+Random Forest,1349,90.0,90.0,True
+Random Forest,1731,0.0,0.0,True
+Random Forest,2645,90.0,90.0,True
+Random Forest,3023,45.0,0.0,False
+Random Forest,1248,45.0,0.0,False
+Random Forest,202,90.0,45.0,False
+Random Forest,2943,90.0,45.0,False
+Random Forest,2892,45.0,45.0,True
+Random Forest,2961,45.0,45.0,True
+Random Forest,2591,0.0,90.0,False
+Random Forest,2977,90.0,90.0,True
+Random Forest,2659,45.0,45.0,True
+Random Forest,30,0.0,0.0,True
+Random Forest,1491,0.0,45.0,False
+Random Forest,661,90.0,45.0,False
+Random Forest,1472,0.0,0.0,True
+Random Forest,1211,45.0,90.0,False
+Random Forest,96,90.0,90.0,True
+Random Forest,1315,90.0,90.0,True
+Random Forest,2097,45.0,45.0,True
+Random Forest,2731,90.0,45.0,False
+Random Forest,2016,45.0,90.0,False
+Random Forest,2950,45.0,45.0,True
+Random Forest,316,90.0,90.0,True
+Random Forest,305,90.0,45.0,False
+Random Forest,2242,45.0,45.0,True
+Random Forest,1110,45.0,45.0,True
+Random Forest,1332,45.0,90.0,False
+Random Forest,2192,45.0,0.0,False
+Random Forest,3478,0.0,45.0,False
+Random Forest,2771,90.0,90.0,True
+Random Forest,345,90.0,90.0,True
+Random Forest,864,90.0,45.0,False
+Random Forest,1554,45.0,45.0,True
+Random Forest,3138,90.0,90.0,True
+Random Forest,3357,90.0,0.0,False
+Random Forest,1400,45.0,45.0,True
+Random Forest,2153,0.0,45.0,False
+Random Forest,320,0.0,0.0,True
+Random Forest,2338,0.0,0.0,True
+Random Forest,2773,45.0,0.0,False
+Random Forest,1023,0.0,0.0,True
+Random Forest,2738,45.0,90.0,False
+Random Forest,1466,45.0,45.0,True
+Random Forest,2601,0.0,0.0,True
+Random Forest,3300,0.0,0.0,True
+Random Forest,3125,90.0,0.0,False
+Random Forest,1309,45.0,45.0,True
+Random Forest,410,45.0,45.0,True
+Random Forest,2756,90.0,0.0,False
+Random Forest,114,45.0,90.0,False
+Random Forest,1803,0.0,45.0,False
+Random Forest,2111,0.0,0.0,True
+Random Forest,1742,90.0,90.0,True
+Random Forest,1199,0.0,45.0,False
+Random Forest,140,45.0,45.0,True
+Random Forest,2708,0.0,45.0,False
+Random Forest,295,0.0,45.0,False
+Random Forest,2923,45.0,45.0,True
+Random Forest,2662,0.0,0.0,True
+Random Forest,1826,90.0,0.0,False
+Random Forest,2060,45.0,90.0,False
+Random Forest,3521,90.0,45.0,False
+Random Forest,192,45.0,90.0,False
+Random Forest,2445,45.0,0.0,False
+Random Forest,2952,45.0,0.0,False
+Random Forest,41,90.0,90.0,True
+Random Forest,2358,45.0,90.0,False
+Random Forest,1936,90.0,90.0,True
+Random Forest,205,45.0,45.0,True
+Random Forest,2633,45.0,0.0,False
+Random Forest,3417,90.0,90.0,True
+Random Forest,3340,90.0,90.0,True
+Random Forest,2593,90.0,0.0,False
+Random Forest,1481,90.0,90.0,True
+Random Forest,1766,0.0,45.0,False
+Random Forest,2737,90.0,90.0,True
+Random Forest,3137,90.0,0.0,False
+Random Forest,459,90.0,45.0,False
+Random Forest,612,0.0,0.0,True
+Random Forest,780,0.0,45.0,False
+Random Forest,3610,90.0,0.0,False
+Random Forest,2416,45.0,0.0,False
+Random Forest,1882,45.0,0.0,False
+Random Forest,1992,45.0,0.0,False
+Random Forest,523,0.0,0.0,True
+Random Forest,330,45.0,0.0,False
+Random Forest,1233,90.0,0.0,False
+Random Forest,440,45.0,45.0,True
+Random Forest,247,45.0,45.0,True
+Random Forest,70,0.0,90.0,False
+Random Forest,2384,45.0,0.0,False
+Random Forest,2839,0.0,0.0,True
+Random Forest,2712,45.0,90.0,False
+Random Forest,2291,0.0,0.0,True
+Random Forest,2775,90.0,90.0,True
+Random Forest,1142,90.0,90.0,True
+Random Forest,664,0.0,45.0,False
+Random Forest,1601,90.0,45.0,False
+Random Forest,2133,90.0,45.0,False
+Random Forest,81,45.0,0.0,False
+Random Forest,434,45.0,90.0,False
+Random Forest,596,90.0,45.0,False
+Random Forest,1525,90.0,0.0,False
+Random Forest,441,45.0,0.0,False
+Random Forest,44,90.0,90.0,True
+Random Forest,290,0.0,0.0,True
+Random Forest,3468,0.0,0.0,True
+Random Forest,1986,45.0,90.0,False
+Random Forest,3380,0.0,45.0,False
+Random Forest,1409,45.0,45.0,True
+Random Forest,1820,45.0,45.0,True
+Random Forest,1176,45.0,90.0,False
+Random Forest,2216,45.0,90.0,False
+Random Forest,3159,0.0,45.0,False
+Random Forest,2468,45.0,0.0,False
+Random Forest,3437,45.0,45.0,True
+Random Forest,302,90.0,90.0,True
+Random Forest,705,0.0,0.0,True
+Random Forest,2125,45.0,90.0,False
+Random Forest,2151,0.0,0.0,True
+Random Forest,3247,45.0,45.0,True
+Random Forest,771,90.0,45.0,False
+Random Forest,2726,0.0,0.0,True
+Random Forest,816,45.0,45.0,True
+Random Forest,520,0.0,90.0,False
+Random Forest,2934,0.0,90.0,False
+Random Forest,2424,90.0,45.0,False
+Random Forest,232,45.0,90.0,False
+Random Forest,538,45.0,45.0,True
+Random Forest,372,90.0,90.0,True
+Random Forest,3207,0.0,45.0,False
+Random Forest,3638,0.0,45.0,False
+Random Forest,226,90.0,90.0,True
+Random Forest,3246,45.0,45.0,True
+Random Forest,1890,0.0,0.0,True
+Random Forest,315,90.0,90.0,True
+Random Forest,1586,45.0,0.0,False
+Random Forest,3230,90.0,0.0,False
+Random Forest,1061,0.0,0.0,True
+Random Forest,819,90.0,0.0,False
+Random Forest,2546,0.0,90.0,False
+Random Forest,1300,45.0,0.0,False
+Random Forest,2574,0.0,0.0,True
+Random Forest,2666,0.0,0.0,True
+Random Forest,3286,90.0,0.0,False
+Random Forest,1461,90.0,0.0,False
+Random Forest,3117,90.0,90.0,True
+Random Forest,3465,0.0,0.0,True
+Random Forest,589,45.0,0.0,False
+Random Forest,793,0.0,45.0,False
+Random Forest,2657,45.0,90.0,False
+Random Forest,2604,0.0,45.0,False
+Random Forest,945,90.0,90.0,True
+Random Forest,496,0.0,45.0,False
+Random Forest,3064,0.0,0.0,True
+Random Forest,2089,45.0,90.0,False
+Random Forest,821,45.0,45.0,True
+Random Forest,2369,0.0,0.0,True
+Random Forest,1914,90.0,90.0,True
+Random Forest,392,0.0,0.0,True
+Random Forest,2253,90.0,45.0,False
+Random Forest,3116,45.0,45.0,True
+Random Forest,871,0.0,90.0,False
+Random Forest,2011,90.0,45.0,False
+Random Forest,2985,45.0,45.0,True
+Random Forest,1030,45.0,45.0,True
+Random Forest,1264,0.0,45.0,False
+Random Forest,1327,45.0,90.0,False
+Random Forest,726,90.0,0.0,False
+Random Forest,2236,45.0,45.0,True
+Random Forest,49,45.0,0.0,False
+Random Forest,1990,45.0,90.0,False
+Random Forest,652,90.0,90.0,True
+Random Forest,2611,90.0,90.0,True
+Random Forest,1330,90.0,90.0,True
+Random Forest,1195,0.0,90.0,False
+Random Forest,268,45.0,90.0,False
+Random Forest,1426,45.0,45.0,True
+Random Forest,2451,0.0,0.0,True
+Random Forest,3031,45.0,45.0,True
+Random Forest,2101,45.0,45.0,True
+Random Forest,1366,90.0,90.0,True
+Random Forest,2752,45.0,0.0,False
+Random Forest,3430,0.0,0.0,True
+Random Forest,402,45.0,0.0,False
+Random Forest,943,45.0,0.0,False
+Random Forest,1757,0.0,45.0,False
+Random Forest,2834,90.0,90.0,True
+Random Forest,193,0.0,45.0,False
+Random Forest,1387,90.0,0.0,False
+Random Forest,2545,90.0,90.0,True
+Random Forest,1412,90.0,45.0,False
+Random Forest,1170,90.0,90.0,True
+Random Forest,2641,0.0,45.0,False
+Random Forest,603,0.0,0.0,True
+Random Forest,3379,45.0,45.0,True
+Random Forest,424,0.0,0.0,True
+Random Forest,1977,0.0,0.0,True
+Random Forest,354,90.0,45.0,False
+Random Forest,1181,90.0,90.0,True
+Random Forest,47,0.0,45.0,False
+Random Forest,1475,90.0,0.0,False
+Random Forest,3175,0.0,45.0,False
+Random Forest,995,45.0,0.0,False
+Random Forest,1522,0.0,90.0,False
+Random Forest,1727,45.0,0.0,False
+Random Forest,322,90.0,90.0,True
+Random Forest,638,90.0,90.0,True
+Random Forest,1617,90.0,90.0,True
+Random Forest,3330,0.0,45.0,False
+Random Forest,1922,45.0,45.0,True
+Random Forest,2681,45.0,0.0,False
+Random Forest,2730,0.0,90.0,False
+Random Forest,1503,45.0,0.0,False
+Random Forest,3228,45.0,90.0,False
+Random Forest,3073,90.0,0.0,False
+Random Forest,1789,0.0,90.0,False
+Random Forest,2491,0.0,0.0,True
+Random Forest,1515,90.0,0.0,False
+Random Forest,1411,45.0,45.0,True
+Random Forest,2346,0.0,90.0,False
+Random Forest,3019,45.0,45.0,True
+Random Forest,1470,90.0,0.0,False
+Random Forest,60,90.0,90.0,True
+Random Forest,378,0.0,0.0,True
+Random Forest,2757,90.0,90.0,True
+Random Forest,1949,90.0,45.0,False
+Random Forest,2711,90.0,90.0,True
+Random Forest,296,90.0,90.0,True
+Random Forest,3258,45.0,0.0,False
+Random Forest,1334,0.0,45.0,False
+Random Forest,383,90.0,90.0,True
+Random Forest,2558,0.0,0.0,True
+Random Forest,3165,45.0,0.0,False
+Random Forest,2432,0.0,45.0,False
+Random Forest,2599,90.0,0.0,False
+Random Forest,2881,45.0,0.0,False
+Random Forest,804,45.0,0.0,False
+Random Forest,2129,45.0,45.0,True
+Random Forest,3354,0.0,0.0,True
+Random Forest,1834,0.0,0.0,True
+Random Forest,3413,45.0,90.0,False
+Random Forest,3489,0.0,0.0,True
+Random Forest,468,0.0,45.0,False
+Random Forest,1542,90.0,0.0,False
+Random Forest,394,0.0,45.0,False
+Random Forest,579,90.0,0.0,False
+Random Forest,108,90.0,0.0,False
+Random Forest,2218,90.0,90.0,True
+Random Forest,542,90.0,90.0,True
+Random Forest,728,45.0,0.0,False
+Random Forest,3597,90.0,0.0,False
+Random Forest,715,0.0,0.0,True
+Random Forest,167,45.0,45.0,True
+Random Forest,688,0.0,0.0,True
+Random Forest,2890,0.0,45.0,False
+Random Forest,3421,45.0,90.0,False
+Random Forest,2768,90.0,90.0,True
+Random Forest,1145,45.0,90.0,False
+Random Forest,1217,45.0,45.0,True
+Random Forest,1850,45.0,0.0,False
+Random Forest,3297,45.0,90.0,False
+Random Forest,2322,90.0,90.0,True
+Random Forest,2457,0.0,90.0,False
+Random Forest,1244,90.0,0.0,False
+Random Forest,3079,0.0,0.0,True
+Random Forest,2821,45.0,45.0,True
+Random Forest,98,45.0,45.0,True
+Random Forest,2128,45.0,0.0,False
+Random Forest,719,45.0,45.0,True
+Random Forest,111,0.0,0.0,True
+Random Forest,605,0.0,90.0,False
+Random Forest,3620,0.0,45.0,False
+Random Forest,9,45.0,0.0,False
+Random Forest,1450,0.0,0.0,True
+Random Forest,2201,0.0,0.0,True
+Random Forest,2429,90.0,90.0,True
+Random Forest,558,90.0,0.0,False
+Random Forest,788,45.0,45.0,True
+Random Forest,2463,90.0,90.0,True
+Random Forest,2710,45.0,45.0,True
+Random Forest,2953,0.0,0.0,True
+Random Forest,2038,90.0,90.0,True
+Random Forest,2784,45.0,90.0,False
+Random Forest,3040,0.0,0.0,True
+Random Forest,760,0.0,0.0,True
+Random Forest,3184,0.0,0.0,True
+Random Forest,1257,45.0,0.0,False
+Random Forest,325,90.0,90.0,True
+Random Forest,272,90.0,90.0,True
+Random Forest,2823,45.0,0.0,False
+Random Forest,742,90.0,45.0,False
+Random Forest,3080,0.0,0.0,True
+Random Forest,3504,90.0,90.0,True
+Random Forest,3315,45.0,45.0,True
+Random Forest,888,90.0,45.0,False
+Random Forest,2960,90.0,90.0,True
+Random Forest,2287,90.0,90.0,True
+Random Forest,2764,90.0,90.0,True
+Random Forest,493,0.0,45.0,False
+Random Forest,107,0.0,0.0,True
+Random Forest,3403,90.0,0.0,False
+Random Forest,2311,0.0,0.0,True
+Random Forest,2803,90.0,45.0,False
+Random Forest,2535,0.0,45.0,False
+Random Forest,660,0.0,0.0,True
+Random Forest,857,0.0,45.0,False
+Random Forest,1975,0.0,45.0,False
+Random Forest,1535,90.0,90.0,True
+Random Forest,285,90.0,90.0,True
+Random Forest,1938,0.0,0.0,True
+Random Forest,3476,90.0,0.0,False
+Random Forest,654,0.0,0.0,True
+Random Forest,3104,45.0,0.0,False
+Random Forest,1608,90.0,90.0,True
+Random Forest,2088,0.0,0.0,True
+Random Forest,1730,90.0,0.0,False
+Random Forest,2001,0.0,0.0,True
+Random Forest,292,90.0,90.0,True
+Random Forest,3607,45.0,45.0,True
+Random Forest,1276,0.0,45.0,False
+Random Forest,2816,45.0,0.0,False
+Random Forest,2980,90.0,45.0,False
+Random Forest,2722,90.0,0.0,False
+Random Forest,2478,90.0,90.0,True
+Random Forest,2418,0.0,0.0,True
+Random Forest,2505,90.0,0.0,False
+Random Forest,3178,90.0,90.0,True
+Random Forest,3120,45.0,90.0,False
+Random Forest,1415,90.0,45.0,False
+Random Forest,909,0.0,0.0,True
+Random Forest,3132,90.0,90.0,True
+Random Forest,892,0.0,45.0,False
+Random Forest,1184,45.0,45.0,True
+Random Forest,99,90.0,90.0,True
+Random Forest,2062,90.0,90.0,True
+Random Forest,3446,90.0,90.0,True
+Random Forest,1647,90.0,90.0,True
+Random Forest,1250,0.0,0.0,True
+Random Forest,2025,0.0,45.0,False
+Random Forest,3406,0.0,0.0,True
+Random Forest,1495,0.0,45.0,False
+Random Forest,3020,90.0,45.0,False
+Random Forest,1948,90.0,90.0,True
+Random Forest,972,90.0,0.0,False
+Random Forest,2096,90.0,45.0,False
+Random Forest,2809,0.0,0.0,True
+Random Forest,799,0.0,0.0,True
+Random Forest,3442,45.0,90.0,False
+Random Forest,3323,45.0,45.0,True
+Random Forest,1033,45.0,45.0,True
+Random Forest,2619,90.0,90.0,True
+Random Forest,2207,45.0,45.0,True
+Random Forest,2033,0.0,0.0,True
+Random Forest,937,0.0,45.0,False
+Random Forest,3588,0.0,45.0,False
+Random Forest,2372,0.0,0.0,True
+Random Forest,1974,0.0,45.0,False
+Random Forest,457,90.0,0.0,False
+Random Forest,1878,45.0,0.0,False
+Random Forest,2637,0.0,45.0,False
+Random Forest,2294,45.0,45.0,True
+Random Forest,125,0.0,0.0,True
+Random Forest,1078,90.0,90.0,True
+Random Forest,986,45.0,45.0,True
+Random Forest,1262,0.0,0.0,True
+Random Forest,3133,0.0,0.0,True
+Random Forest,2150,45.0,90.0,False
+Random Forest,2794,0.0,45.0,False
+Random Forest,2905,0.0,0.0,True
+Random Forest,318,90.0,90.0,True
+Random Forest,3505,90.0,45.0,False
+Random Forest,2161,45.0,90.0,False
+Random Forest,377,0.0,45.0,False
+SVM,3435,45.0,45.0,True
+SVM,122,90.0,45.0,False
+SVM,1463,0.0,90.0,False
+SVM,194,90.0,90.0,True
+SVM,1253,90.0,90.0,True
+SVM,3100,0.0,90.0,False
+SVM,210,45.0,0.0,False
+SVM,2132,45.0,45.0,True
+SVM,2246,0.0,0.0,True
+SVM,449,45.0,0.0,False
+SVM,3513,45.0,45.0,True
+SVM,2064,90.0,0.0,False
+SVM,2426,45.0,0.0,False
+SVM,1747,45.0,90.0,False
+SVM,3543,90.0,0.0,False
+SVM,1582,0.0,0.0,True
+SVM,31,45.0,0.0,False
+SVM,1336,0.0,45.0,False
+SVM,2942,0.0,0.0,True
+SVM,1604,0.0,45.0,False
+SVM,1926,0.0,45.0,False
+SVM,3088,90.0,90.0,True
+SVM,1595,0.0,45.0,False
+SVM,3458,0.0,0.0,True
+SVM,1854,0.0,45.0,False
+SVM,2136,45.0,45.0,True
+SVM,1685,90.0,90.0,True
+SVM,53,90.0,90.0,True
+SVM,3632,0.0,90.0,False
+SVM,755,45.0,0.0,False
+SVM,3189,0.0,0.0,True
+SVM,1602,0.0,0.0,True
+SVM,564,90.0,90.0,True
+SVM,1480,45.0,0.0,False
+SVM,1071,90.0,90.0,True
+SVM,2454,90.0,90.0,True
+SVM,1138,45.0,45.0,True
+SVM,1203,90.0,45.0,False
+SVM,2075,45.0,45.0,True
+SVM,1689,0.0,45.0,False
+SVM,3011,90.0,90.0,True
+SVM,69,90.0,0.0,False
+SVM,2832,45.0,90.0,False
+SVM,445,45.0,45.0,True
+SVM,649,90.0,0.0,False
+SVM,266,0.0,90.0,False
+SVM,2190,0.0,0.0,True
+SVM,3422,45.0,0.0,False
+SVM,861,90.0,0.0,False
+SVM,1539,90.0,90.0,True
+SVM,2899,0.0,0.0,True
+SVM,252,45.0,45.0,True
+SVM,918,90.0,90.0,True
+SVM,390,0.0,0.0,True
+SVM,3369,90.0,90.0,True
+SVM,1089,45.0,45.0,True
+SVM,1202,45.0,0.0,False
+SVM,2533,45.0,0.0,False
+SVM,1204,0.0,0.0,True
+SVM,3050,0.0,45.0,False
+SVM,1991,0.0,0.0,True
+SVM,2901,0.0,0.0,True
+SVM,3223,0.0,45.0,False
+SVM,311,45.0,45.0,True
+SVM,3398,0.0,45.0,False
+SVM,1436,45.0,45.0,True
+SVM,1667,90.0,90.0,True
+SVM,2007,90.0,45.0,False
+SVM,2813,45.0,45.0,True
+SVM,594,90.0,0.0,False
+SVM,2313,90.0,90.0,True
+SVM,3154,45.0,0.0,False
+SVM,2167,45.0,45.0,True
+SVM,1405,90.0,90.0,True
+SVM,2232,0.0,45.0,False
+SVM,1036,45.0,90.0,False
+SVM,1143,45.0,0.0,False
+SVM,528,45.0,45.0,True
+SVM,2917,0.0,0.0,True
+SVM,1282,0.0,45.0,False
+SVM,3453,0.0,0.0,True
+SVM,659,0.0,0.0,True
+SVM,484,45.0,0.0,False
+SVM,903,45.0,45.0,True
+SVM,2080,90.0,90.0,True
+SVM,3043,90.0,90.0,True
+SVM,1985,0.0,90.0,False
+SVM,2653,90.0,0.0,False
+SVM,2431,0.0,45.0,False
+SVM,546,45.0,0.0,False
+SVM,1275,0.0,90.0,False
+SVM,513,45.0,90.0,False
+SVM,3516,45.0,45.0,True
+SVM,3267,0.0,45.0,False
+SVM,3111,0.0,45.0,False
+SVM,2175,45.0,45.0,True
+SVM,3367,90.0,45.0,False
+SVM,1923,0.0,45.0,False
+SVM,2553,90.0,45.0,False
+SVM,957,45.0,45.0,True
+SVM,2836,0.0,45.0,False
+SVM,1087,90.0,90.0,True
+SVM,1489,45.0,0.0,False
+SVM,2354,90.0,90.0,True
+SVM,1769,45.0,0.0,False
+SVM,1942,90.0,90.0,True
+SVM,2355,90.0,90.0,True
+SVM,3110,45.0,90.0,False
+SVM,2767,90.0,45.0,False
+SVM,51,0.0,0.0,True
+SVM,1341,0.0,45.0,False
+SVM,3350,0.0,0.0,True
+SVM,2154,45.0,0.0,False
+SVM,3549,90.0,90.0,True
+SVM,3241,45.0,0.0,False
+SVM,195,90.0,0.0,False
+SVM,1015,45.0,45.0,True
+SVM,911,0.0,0.0,True
+SVM,2444,90.0,45.0,False
+SVM,646,90.0,45.0,False
+SVM,531,45.0,90.0,False
+SVM,495,0.0,45.0,False
+SVM,33,45.0,45.0,True
+SVM,2174,0.0,45.0,False
+SVM,653,0.0,90.0,False
+SVM,974,0.0,0.0,True
+SVM,2107,45.0,0.0,False
+SVM,818,0.0,0.0,True
+SVM,2971,45.0,0.0,False
+SVM,1231,45.0,0.0,False
+SVM,2100,0.0,0.0,True
+SVM,525,90.0,90.0,True
+SVM,323,45.0,90.0,False
+SVM,1642,0.0,0.0,True
+SVM,203,90.0,90.0,True
+SVM,1127,90.0,90.0,True
+SVM,1107,45.0,90.0,False
+SVM,1759,45.0,90.0,False
+SVM,1628,0.0,0.0,True
+SVM,355,90.0,45.0,False
+SVM,813,45.0,0.0,False
+SVM,574,90.0,0.0,False
+SVM,2090,0.0,45.0,False
+SVM,607,90.0,90.0,True
+SVM,3644,90.0,90.0,True
+SVM,1490,45.0,0.0,False
+SVM,2441,45.0,90.0,False
+SVM,3619,0.0,0.0,True
+SVM,1590,45.0,90.0,False
+SVM,338,90.0,90.0,True
+SVM,724,0.0,0.0,True
+SVM,3087,90.0,90.0,True
+SVM,2955,45.0,90.0,False
+SVM,2586,45.0,90.0,False
+SVM,4,0.0,90.0,False
+SVM,647,90.0,90.0,True
+SVM,1353,45.0,45.0,True
+SVM,1403,0.0,0.0,True
+SVM,1068,90.0,0.0,False
+SVM,3007,0.0,0.0,True
+SVM,2811,45.0,45.0,True
+SVM,2305,0.0,0.0,True
+SVM,3089,45.0,0.0,False
+SVM,3147,0.0,0.0,True
+SVM,1055,90.0,45.0,False
+SVM,2403,45.0,0.0,False
+SVM,1277,90.0,90.0,True
+SVM,452,45.0,45.0,True
+SVM,277,0.0,45.0,False
+SVM,1530,0.0,0.0,True
+SVM,3195,0.0,0.0,True
+SVM,2739,0.0,0.0,True
+SVM,3227,90.0,90.0,True
+SVM,2877,45.0,0.0,False
+SVM,1722,0.0,0.0,True
+SVM,3562,0.0,0.0,True
+SVM,2676,90.0,0.0,False
+SVM,1947,90.0,0.0,False
+SVM,3345,0.0,45.0,False
+SVM,3565,45.0,90.0,False
+SVM,2023,0.0,0.0,True
+SVM,407,45.0,90.0,False
+SVM,2376,0.0,45.0,False
+SVM,3291,0.0,0.0,True
+SVM,1765,45.0,45.0,True
+SVM,1059,0.0,0.0,True
+SVM,2043,90.0,90.0,True
+SVM,436,45.0,45.0,True
+SVM,1364,45.0,90.0,False
+SVM,655,0.0,0.0,True
+SVM,227,90.0,90.0,True
+SVM,1223,45.0,45.0,True
+SVM,67,0.0,90.0,False
+SVM,2063,45.0,90.0,False
+SVM,784,90.0,90.0,True
+SVM,2664,0.0,0.0,True
+SVM,1588,90.0,90.0,True
+SVM,2284,45.0,45.0,True
+SVM,3390,45.0,45.0,True
+SVM,3567,0.0,0.0,True
+SVM,3310,90.0,90.0,True
+SVM,3344,90.0,45.0,False
+SVM,3618,0.0,0.0,True
+SVM,798,45.0,45.0,True
+SVM,2196,45.0,90.0,False
+SVM,2263,90.0,90.0,True
+SVM,3211,45.0,45.0,True
+SVM,2970,0.0,0.0,True
+SVM,2831,90.0,90.0,True
+SVM,3077,90.0,90.0,True
+SVM,1712,90.0,45.0,False
+SVM,3054,0.0,0.0,True
+SVM,1493,90.0,0.0,False
+SVM,1306,90.0,90.0,True
+SVM,2390,90.0,0.0,False
+SVM,1855,45.0,45.0,True
+SVM,1668,45.0,45.0,True
+SVM,993,0.0,0.0,True
+SVM,395,90.0,45.0,False
+SVM,2065,0.0,0.0,True
+SVM,3115,90.0,90.0,True
+SVM,1659,45.0,0.0,False
+SVM,1733,45.0,90.0,False
+SVM,2312,90.0,90.0,True
+SVM,3333,45.0,45.0,True
+SVM,2410,45.0,45.0,True
+SVM,1135,90.0,90.0,True
+SVM,790,90.0,45.0,False
+SVM,2309,45.0,0.0,False
+SVM,3061,45.0,90.0,False
+SVM,3479,45.0,45.0,True
+SVM,1180,0.0,45.0,False
+SVM,454,90.0,90.0,True
+SVM,1005,90.0,0.0,False
+SVM,1987,0.0,90.0,False
+SVM,3327,0.0,0.0,True
+SVM,1046,90.0,90.0,True
+SVM,154,90.0,0.0,False
+SVM,3035,45.0,0.0,False
+SVM,2872,90.0,45.0,False
+SVM,1161,90.0,0.0,False
+SVM,2948,90.0,45.0,False
+SVM,1831,90.0,45.0,False
+SVM,1460,90.0,45.0,False
+SVM,600,90.0,90.0,True
+SVM,2350,0.0,90.0,False
+SVM,2763,90.0,45.0,False
+SVM,3409,0.0,0.0,True
+SVM,353,90.0,0.0,False
+SVM,1478,0.0,0.0,True
+SVM,2500,45.0,0.0,False
+SVM,2177,45.0,0.0,False
+SVM,2303,0.0,0.0,True
+SVM,1133,45.0,45.0,True
+SVM,1182,0.0,0.0,True
+SVM,2393,45.0,0.0,False
+SVM,3219,0.0,90.0,False
+SVM,3450,90.0,0.0,False
+SVM,3183,90.0,90.0,True
+SVM,474,0.0,0.0,True
+SVM,684,90.0,90.0,True
+SVM,84,45.0,0.0,False
+SVM,2777,45.0,0.0,False
+SVM,2718,90.0,90.0,True
+SVM,1874,45.0,90.0,False
+SVM,509,0.0,45.0,False
+SVM,8,45.0,90.0,False
+SVM,455,90.0,90.0,True
+SVM,1183,90.0,90.0,True
+SVM,1333,45.0,45.0,True
+SVM,840,0.0,0.0,True
+SVM,1146,90.0,90.0,True
+SVM,2118,45.0,45.0,True
+SVM,2181,45.0,45.0,True
+SVM,3306,45.0,90.0,False
+SVM,669,90.0,45.0,False
+SVM,3092,0.0,0.0,True
+SVM,149,45.0,90.0,False
+SVM,3070,0.0,90.0,False
+SVM,1573,90.0,90.0,True
+SVM,534,0.0,45.0,False
+SVM,14,45.0,90.0,False
+SVM,347,45.0,0.0,False
+SVM,1222,0.0,45.0,False
+SVM,1575,45.0,0.0,False
+SVM,2674,0.0,0.0,True
+SVM,2922,90.0,90.0,True
+SVM,1221,0.0,90.0,False
+SVM,1984,0.0,0.0,True
+SVM,637,0.0,90.0,False
+SVM,895,45.0,45.0,True
+SVM,3592,90.0,0.0,False
+SVM,1836,45.0,45.0,True
+SVM,1950,0.0,0.0,True
+SVM,3101,90.0,90.0,True
+SVM,2006,45.0,45.0,True
+SVM,3360,45.0,45.0,True
+SVM,3278,45.0,45.0,True
+SVM,2259,0.0,0.0,True
+SVM,2506,0.0,0.0,True
+SVM,497,45.0,0.0,False
+SVM,1970,45.0,45.0,True
+SVM,3166,90.0,90.0,True
+SVM,3066,45.0,90.0,False
+SVM,738,45.0,45.0,True
+SVM,150,45.0,45.0,True
+SVM,3480,0.0,45.0,False
+SVM,2850,45.0,0.0,False
+SVM,644,45.0,45.0,True
+SVM,3022,45.0,45.0,True
+SVM,753,45.0,45.0,True
+SVM,1756,0.0,45.0,False
+SVM,1445,0.0,45.0,False
+SVM,692,0.0,45.0,False
+SVM,2240,45.0,0.0,False
+SVM,2511,90.0,45.0,False
+SVM,2262,90.0,0.0,False
+SVM,1538,0.0,45.0,False
+SVM,3252,0.0,0.0,True
+SVM,1767,0.0,0.0,True
+SVM,3596,0.0,45.0,False
+SVM,2992,45.0,0.0,False
+SVM,1035,90.0,90.0,True
+SVM,2300,90.0,45.0,False
+SVM,1043,0.0,0.0,True
+SVM,155,0.0,90.0,False
+SVM,1880,0.0,45.0,False
+SVM,2582,0.0,45.0,False
+SVM,1212,90.0,90.0,True
+SVM,2184,90.0,45.0,False
+SVM,3424,45.0,0.0,False
+SVM,1812,45.0,90.0,False
+SVM,1299,90.0,90.0,True
+SVM,1029,45.0,45.0,True
+SVM,581,90.0,90.0,True
+SVM,3068,0.0,0.0,True
+SVM,3429,45.0,45.0,True
+SVM,976,45.0,45.0,True
+SVM,2909,0.0,0.0,True
+SVM,1905,90.0,90.0,True
+SVM,2924,45.0,45.0,True
+SVM,3295,0.0,0.0,True
+SVM,1003,90.0,90.0,True
+SVM,576,90.0,90.0,True
+SVM,419,0.0,45.0,False
+SVM,3094,90.0,45.0,False
+SVM,3400,90.0,0.0,False
+SVM,475,90.0,45.0,False
+SVM,2239,90.0,0.0,False
+SVM,425,45.0,45.0,True
+SVM,1818,0.0,45.0,False
+SVM,1162,90.0,90.0,True
+SVM,3394,0.0,0.0,True
+SVM,2268,90.0,90.0,True
+SVM,1349,90.0,45.0,False
+SVM,1731,0.0,0.0,True
+SVM,2645,90.0,90.0,True
+SVM,3023,45.0,45.0,True
+SVM,1248,45.0,90.0,False
+SVM,202,90.0,90.0,True
+SVM,2943,90.0,0.0,False
+SVM,2892,45.0,45.0,True
+SVM,2961,45.0,45.0,True
+SVM,2591,0.0,0.0,True
+SVM,2977,90.0,90.0,True
+SVM,2659,45.0,45.0,True
+SVM,30,0.0,0.0,True
+SVM,1491,0.0,45.0,False
+SVM,661,90.0,45.0,False
+SVM,1472,0.0,0.0,True
+SVM,1211,45.0,90.0,False
+SVM,96,90.0,90.0,True
+SVM,1315,90.0,90.0,True
+SVM,2097,45.0,0.0,False
+SVM,2731,90.0,90.0,True
+SVM,2016,45.0,45.0,True
+SVM,2950,45.0,90.0,False
+SVM,316,90.0,90.0,True
+SVM,305,90.0,45.0,False
+SVM,2242,45.0,45.0,True
+SVM,1110,45.0,45.0,True
+SVM,1332,45.0,0.0,False
+SVM,2192,45.0,0.0,False
+SVM,3478,0.0,90.0,False
+SVM,2771,90.0,90.0,True
+SVM,345,90.0,90.0,True
+SVM,864,90.0,45.0,False
+SVM,1554,45.0,45.0,True
+SVM,3138,90.0,90.0,True
+SVM,3357,90.0,0.0,False
+SVM,1400,45.0,0.0,False
+SVM,2153,0.0,90.0,False
+SVM,320,0.0,90.0,False
+SVM,2338,0.0,0.0,True
+SVM,2773,45.0,0.0,False
+SVM,1023,0.0,0.0,True
+SVM,2738,45.0,90.0,False
+SVM,1466,45.0,45.0,True
+SVM,2601,0.0,0.0,True
+SVM,3300,0.0,0.0,True
+SVM,3125,90.0,90.0,True
+SVM,1309,45.0,45.0,True
+SVM,410,45.0,90.0,False
+SVM,2756,90.0,45.0,False
+SVM,114,45.0,90.0,False
+SVM,1803,0.0,45.0,False
+SVM,2111,0.0,90.0,False
+SVM,1742,90.0,90.0,True
+SVM,1199,0.0,0.0,True
+SVM,140,45.0,45.0,True
+SVM,2708,0.0,45.0,False
+SVM,295,0.0,0.0,True
+SVM,2923,45.0,90.0,False
+SVM,2662,0.0,90.0,False
+SVM,1826,90.0,45.0,False
+SVM,2060,45.0,45.0,True
+SVM,3521,90.0,45.0,False
+SVM,192,45.0,45.0,True
+SVM,2445,45.0,0.0,False
+SVM,2952,45.0,0.0,False
+SVM,41,90.0,90.0,True
+SVM,2358,45.0,90.0,False
+SVM,1936,90.0,90.0,True
+SVM,205,45.0,45.0,True
+SVM,2633,45.0,45.0,True
+SVM,3417,90.0,90.0,True
+SVM,3340,90.0,90.0,True
+SVM,2593,90.0,0.0,False
+SVM,1481,90.0,90.0,True
+SVM,1766,0.0,45.0,False
+SVM,2737,90.0,45.0,False
+SVM,3137,90.0,90.0,True
+SVM,459,90.0,45.0,False
+SVM,612,0.0,45.0,False
+SVM,780,0.0,45.0,False
+SVM,3610,90.0,0.0,False
+SVM,2416,45.0,45.0,True
+SVM,1882,45.0,90.0,False
+SVM,1992,45.0,0.0,False
+SVM,523,0.0,0.0,True
+SVM,330,45.0,0.0,False
+SVM,1233,90.0,0.0,False
+SVM,440,45.0,45.0,True
+SVM,247,45.0,0.0,False
+SVM,70,0.0,0.0,True
+SVM,2384,45.0,45.0,True
+SVM,2839,0.0,0.0,True
+SVM,2712,45.0,90.0,False
+SVM,2291,0.0,0.0,True
+SVM,2775,90.0,90.0,True
+SVM,1142,90.0,90.0,True
+SVM,664,0.0,45.0,False
+SVM,1601,90.0,45.0,False
+SVM,2133,90.0,90.0,True
+SVM,81,45.0,45.0,True
+SVM,434,45.0,45.0,True
+SVM,596,90.0,90.0,True
+SVM,1525,90.0,45.0,False
+SVM,441,45.0,45.0,True
+SVM,44,90.0,90.0,True
+SVM,290,0.0,0.0,True
+SVM,3468,0.0,45.0,False
+SVM,1986,45.0,90.0,False
+SVM,3380,0.0,0.0,True
+SVM,1409,45.0,45.0,True
+SVM,1820,45.0,90.0,False
+SVM,1176,45.0,90.0,False
+SVM,2216,45.0,90.0,False
+SVM,3159,0.0,0.0,True
+SVM,2468,45.0,0.0,False
+SVM,3437,45.0,45.0,True
+SVM,302,90.0,90.0,True
+SVM,705,0.0,45.0,False
+SVM,2125,45.0,45.0,True
+SVM,2151,0.0,45.0,False
+SVM,3247,45.0,0.0,False
+SVM,771,90.0,90.0,True
+SVM,2726,0.0,45.0,False
+SVM,816,45.0,45.0,True
+SVM,520,0.0,0.0,True
+SVM,2934,0.0,90.0,False
+SVM,2424,90.0,0.0,False
+SVM,232,45.0,45.0,True
+SVM,538,45.0,45.0,True
+SVM,372,90.0,90.0,True
+SVM,3207,0.0,0.0,True
+SVM,3638,0.0,0.0,True
+SVM,226,90.0,90.0,True
+SVM,3246,45.0,45.0,True
+SVM,1890,0.0,45.0,False
+SVM,315,90.0,90.0,True
+SVM,1586,45.0,0.0,False
+SVM,3230,90.0,90.0,True
+SVM,1061,0.0,0.0,True
+SVM,819,90.0,45.0,False
+SVM,2546,0.0,90.0,False
+SVM,1300,45.0,90.0,False
+SVM,2574,0.0,45.0,False
+SVM,2666,0.0,0.0,True
+SVM,3286,90.0,0.0,False
+SVM,1461,90.0,45.0,False
+SVM,3117,90.0,45.0,False
+SVM,3465,0.0,90.0,False
+SVM,589,45.0,45.0,True
+SVM,793,0.0,45.0,False
+SVM,2657,45.0,90.0,False
+SVM,2604,0.0,0.0,True
+SVM,945,90.0,90.0,True
+SVM,496,0.0,0.0,True
+SVM,3064,0.0,45.0,False
+SVM,2089,45.0,45.0,True
+SVM,821,45.0,0.0,False
+SVM,2369,0.0,0.0,True
+SVM,1914,90.0,90.0,True
+SVM,392,0.0,0.0,True
+SVM,2253,90.0,0.0,False
+SVM,3116,45.0,45.0,True
+SVM,871,0.0,45.0,False
+SVM,2011,90.0,45.0,False
+SVM,2985,45.0,0.0,False
+SVM,1030,45.0,45.0,True
+SVM,1264,0.0,45.0,False
+SVM,1327,45.0,90.0,False
+SVM,726,90.0,45.0,False
+SVM,2236,45.0,45.0,True
+SVM,49,45.0,45.0,True
+SVM,1990,45.0,90.0,False
+SVM,652,90.0,45.0,False
+SVM,2611,90.0,90.0,True
+SVM,1330,90.0,0.0,False
+SVM,1195,0.0,90.0,False
+SVM,268,45.0,90.0,False
+SVM,1426,45.0,0.0,False
+SVM,2451,0.0,0.0,True
+SVM,3031,45.0,90.0,False
+SVM,2101,45.0,0.0,False
+SVM,1366,90.0,90.0,True
+SVM,2752,45.0,0.0,False
+SVM,3430,0.0,0.0,True
+SVM,402,45.0,45.0,True
+SVM,943,45.0,45.0,True
+SVM,1757,0.0,90.0,False
+SVM,2834,90.0,45.0,False
+SVM,193,0.0,45.0,False
+SVM,1387,90.0,45.0,False
+SVM,2545,90.0,45.0,False
+SVM,1412,90.0,90.0,True
+SVM,1170,90.0,90.0,True
+SVM,2641,0.0,90.0,False
+SVM,603,0.0,0.0,True
+SVM,3379,45.0,45.0,True
+SVM,424,0.0,0.0,True
+SVM,1977,0.0,45.0,False
+SVM,354,90.0,90.0,True
+SVM,1181,90.0,90.0,True
+SVM,47,0.0,90.0,False
+SVM,1475,90.0,0.0,False
+SVM,3175,0.0,45.0,False
+SVM,995,45.0,0.0,False
+SVM,1522,0.0,45.0,False
+SVM,1727,45.0,0.0,False
+SVM,322,90.0,90.0,True
+SVM,638,90.0,90.0,True
+SVM,1617,90.0,45.0,False
+SVM,3330,0.0,0.0,True
+SVM,1922,45.0,45.0,True
+SVM,2681,45.0,0.0,False
+SVM,2730,0.0,90.0,False
+SVM,1503,45.0,0.0,False
+SVM,3228,45.0,90.0,False
+SVM,3073,90.0,90.0,True
+SVM,1789,0.0,90.0,False
+SVM,2491,0.0,45.0,False
+SVM,1515,90.0,90.0,True
+SVM,1411,45.0,45.0,True
+SVM,2346,0.0,45.0,False
+SVM,3019,45.0,45.0,True
+SVM,1470,90.0,45.0,False
+SVM,60,90.0,90.0,True
+SVM,378,0.0,0.0,True
+SVM,2757,90.0,90.0,True
+SVM,1949,90.0,45.0,False
+SVM,2711,90.0,90.0,True
+SVM,296,90.0,90.0,True
+SVM,3258,45.0,45.0,True
+SVM,1334,0.0,45.0,False
+SVM,383,90.0,0.0,False
+SVM,2558,0.0,0.0,True
+SVM,3165,45.0,45.0,True
+SVM,2432,0.0,45.0,False
+SVM,2599,90.0,0.0,False
+SVM,2881,45.0,0.0,False
+SVM,804,45.0,0.0,False
+SVM,2129,45.0,45.0,True
+SVM,3354,0.0,0.0,True
+SVM,1834,0.0,0.0,True
+SVM,3413,45.0,90.0,False
+SVM,3489,0.0,45.0,False
+SVM,468,0.0,45.0,False
+SVM,1542,90.0,90.0,True
+SVM,394,0.0,45.0,False
+SVM,579,90.0,45.0,False
+SVM,108,90.0,0.0,False
+SVM,2218,90.0,45.0,False
+SVM,542,90.0,90.0,True
+SVM,728,45.0,45.0,True
+SVM,3597,90.0,90.0,True
+SVM,715,0.0,0.0,True
+SVM,167,45.0,0.0,False
+SVM,688,0.0,0.0,True
+SVM,2890,0.0,45.0,False
+SVM,3421,45.0,90.0,False
+SVM,2768,90.0,90.0,True
+SVM,1145,45.0,45.0,True
+SVM,1217,45.0,90.0,False
+SVM,1850,45.0,0.0,False
+SVM,3297,45.0,90.0,False
+SVM,2322,90.0,90.0,True
+SVM,2457,0.0,90.0,False
+SVM,1244,90.0,45.0,False
+SVM,3079,0.0,0.0,True
+SVM,2821,45.0,0.0,False
+SVM,98,45.0,90.0,False
+SVM,2128,45.0,90.0,False
+SVM,719,45.0,45.0,True
+SVM,111,0.0,0.0,True
+SVM,605,0.0,45.0,False
+SVM,3620,0.0,0.0,True
+SVM,9,45.0,90.0,False
+SVM,1450,0.0,0.0,True
+SVM,2201,0.0,0.0,True
+SVM,2429,90.0,90.0,True
+SVM,558,90.0,45.0,False
+SVM,788,45.0,45.0,True
+SVM,2463,90.0,90.0,True
+SVM,2710,45.0,45.0,True
+SVM,2953,0.0,0.0,True
+SVM,2038,90.0,90.0,True
+SVM,2784,45.0,0.0,False
+SVM,3040,0.0,0.0,True
+SVM,760,0.0,45.0,False
+SVM,3184,0.0,0.0,True
+SVM,1257,45.0,45.0,True
+SVM,325,90.0,90.0,True
+SVM,272,90.0,90.0,True
+SVM,2823,45.0,0.0,False
+SVM,742,90.0,45.0,False
+SVM,3080,0.0,0.0,True
+SVM,3504,90.0,90.0,True
+SVM,3315,45.0,90.0,False
+SVM,888,90.0,90.0,True
+SVM,2960,90.0,90.0,True
+SVM,2287,90.0,90.0,True
+SVM,2764,90.0,90.0,True
+SVM,493,0.0,45.0,False
+SVM,107,0.0,0.0,True
+SVM,3403,90.0,45.0,False
+SVM,2311,0.0,90.0,False
+SVM,2803,90.0,90.0,True
+SVM,2535,0.0,90.0,False
+SVM,660,0.0,45.0,False
+SVM,857,0.0,45.0,False
+SVM,1975,0.0,45.0,False
+SVM,1535,90.0,90.0,True
+SVM,285,90.0,90.0,True
+SVM,1938,0.0,0.0,True
+SVM,3476,90.0,0.0,False
+SVM,654,0.0,0.0,True
+SVM,3104,45.0,90.0,False
+SVM,1608,90.0,90.0,True
+SVM,2088,0.0,0.0,True
+SVM,1730,90.0,0.0,False
+SVM,2001,0.0,0.0,True
+SVM,292,90.0,90.0,True
+SVM,3607,45.0,45.0,True
+SVM,1276,0.0,0.0,True
+SVM,2816,45.0,90.0,False
+SVM,2980,90.0,90.0,True
+SVM,2722,90.0,45.0,False
+SVM,2478,90.0,90.0,True
+SVM,2418,0.0,90.0,False
+SVM,2505,90.0,90.0,True
+SVM,3178,90.0,45.0,False
+SVM,3120,45.0,45.0,True
+SVM,1415,90.0,45.0,False
+SVM,909,0.0,0.0,True
+SVM,3132,90.0,90.0,True
+SVM,892,0.0,0.0,True
+SVM,1184,45.0,45.0,True
+SVM,99,90.0,90.0,True
+SVM,2062,90.0,45.0,False
+SVM,3446,90.0,90.0,True
+SVM,1647,90.0,90.0,True
+SVM,1250,0.0,90.0,False
+SVM,2025,0.0,45.0,False
+SVM,3406,0.0,0.0,True
+SVM,1495,0.0,0.0,True
+SVM,3020,90.0,45.0,False
+SVM,1948,90.0,45.0,False
+SVM,972,90.0,90.0,True
+SVM,2096,90.0,90.0,True
+SVM,2809,0.0,0.0,True
+SVM,799,0.0,0.0,True
+SVM,3442,45.0,90.0,False
+SVM,3323,45.0,90.0,False
+SVM,1033,45.0,0.0,False
+SVM,2619,90.0,45.0,False
+SVM,2207,45.0,45.0,True
+SVM,2033,0.0,45.0,False
+SVM,937,0.0,45.0,False
+SVM,3588,0.0,0.0,True
+SVM,2372,0.0,45.0,False
+SVM,1974,0.0,45.0,False
+SVM,457,90.0,45.0,False
+SVM,1878,45.0,45.0,True
+SVM,2637,0.0,45.0,False
+SVM,2294,45.0,90.0,False
+SVM,125,0.0,0.0,True
+SVM,1078,90.0,90.0,True
+SVM,986,45.0,90.0,False
+SVM,1262,0.0,0.0,True
+SVM,3133,0.0,0.0,True
+SVM,2150,45.0,90.0,False
+SVM,2794,0.0,0.0,True
+SVM,2905,0.0,0.0,True
+SVM,318,90.0,45.0,False
+SVM,3505,90.0,45.0,False
+SVM,2161,45.0,45.0,True
+SVM,377,0.0,90.0,False
